@@ -1,0 +1,2528 @@
+{
+  "data": {
+    "edges": [
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "LanguageModelComponent",
+            "id": "LanguageModelComponent-P3wkI",
+            "name": "text_output",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "input_value",
+            "id": "LanguageModelComponent-su7FL",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-LanguageModelComponent-P3wkI{œdataTypeœ:œLanguageModelComponentœ,œidœ:œLanguageModelComponent-P3wkIœ,œnameœ:œtext_outputœ,œoutput_typesœ:[œMessageœ]}-LanguageModelComponent-su7FL{œfieldNameœ:œinput_valueœ,œidœ:œLanguageModelComponent-su7FLœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "LanguageModelComponent-P3wkI",
+        "sourceHandle": "{œdataTypeœ:œLanguageModelComponentœ,œidœ:œLanguageModelComponent-P3wkIœ,œnameœ:œtext_outputœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "LanguageModelComponent-su7FL",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œLanguageModelComponent-su7FLœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "ChatOutput",
+            "id": "ChatOutput-g0wI8",
+            "name": "message",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "message_text",
+            "id": "FacebookPostComponent-FcOl1",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-ChatOutput-g0wI8{œdataTypeœ:œChatOutputœ,œidœ:œChatOutput-g0wI8œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}-FacebookPostComponent-FcOl1{œfieldNameœ:œmessage_textœ,œidœ:œFacebookPostComponent-FcOl1œ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "ChatOutput-g0wI8",
+        "sourceHandle": "{œdataTypeœ:œChatOutputœ,œidœ:œChatOutput-g0wI8œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "FacebookPostComponent-FcOl1",
+        "targetHandle": "{œfieldNameœ:œmessage_textœ,œidœ:œFacebookPostComponent-FcOl1œ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "ChatOutput",
+            "id": "ChatOutput-g0wI8",
+            "name": "message",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "caption_text",
+            "id": "LinkedInPostComponent-BeF6l",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-ChatOutput-g0wI8{œdataTypeœ:œChatOutputœ,œidœ:œChatOutput-g0wI8œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}-LinkedInPostComponent-BeF6l{œfieldNameœ:œcaption_textœ,œidœ:œLinkedInPostComponent-BeF6lœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "ChatOutput-g0wI8",
+        "sourceHandle": "{œdataTypeœ:œChatOutputœ,œidœ:œChatOutput-g0wI8œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "LinkedInPostComponent-BeF6l",
+        "targetHandle": "{œfieldNameœ:œcaption_textœ,œidœ:œLinkedInPostComponent-BeF6lœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "StoreMessage",
+            "id": "StoreMessage-e2CnE",
+            "name": "stored_messages",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "image_url_1",
+            "id": "FacebookPostComponent-FcOl1",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-StoreMessage-e2CnE{œdataTypeœ:œStoreMessageœ,œidœ:œStoreMessage-e2CnEœ,œnameœ:œstored_messagesœ,œoutput_typesœ:[œMessageœ]}-FacebookPostComponent-FcOl1{œfieldNameœ:œimage_url_1œ,œidœ:œFacebookPostComponent-FcOl1œ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "StoreMessage-e2CnE",
+        "sourceHandle": "{œdataTypeœ:œStoreMessageœ,œidœ:œStoreMessage-e2CnEœ,œnameœ:œstored_messagesœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "FacebookPostComponent-FcOl1",
+        "targetHandle": "{œfieldNameœ:œimage_url_1œ,œidœ:œFacebookPostComponent-FcOl1œ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "StoreMessage",
+            "id": "StoreMessage-e2CnE",
+            "name": "stored_messages",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "image_url_1",
+            "id": "LinkedInPostComponent-BeF6l",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-StoreMessage-e2CnE{œdataTypeœ:œStoreMessageœ,œidœ:œStoreMessage-e2CnEœ,œnameœ:œstored_messagesœ,œoutput_typesœ:[œMessageœ]}-LinkedInPostComponent-BeF6l{œfieldNameœ:œimage_url_1œ,œidœ:œLinkedInPostComponent-BeF6lœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "StoreMessage-e2CnE",
+        "sourceHandle": "{œdataTypeœ:œStoreMessageœ,œidœ:œStoreMessage-e2CnEœ,œnameœ:œstored_messagesœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "LinkedInPostComponent-BeF6l",
+        "targetHandle": "{œfieldNameœ:œimage_url_1œ,œidœ:œLinkedInPostComponent-BeF6lœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "TextOutput",
+            "id": "TextOutput-GOx8y",
+            "name": "text",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "input_value",
+            "id": "ChatOutput-g0wI8",
+            "inputTypes": [
+              "Data",
+              "DataFrame",
+              "Message"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "reactflow__edge-TextOutput-GOx8y{œdataTypeœ:œTextOutputœ,œidœ:œTextOutput-GOx8yœ,œnameœ:œtextœ,œoutput_typesœ:[œMessageœ]}-ChatOutput-g0wI8{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-g0wI8œ,œinputTypesœ:[œDataœ,œDataFrameœ,œMessageœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "TextOutput-GOx8y",
+        "sourceHandle": "{œdataTypeœ:œTextOutputœ,œidœ:œTextOutput-GOx8yœ,œnameœ:œtextœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "ChatOutput-g0wI8",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-g0wI8œ,œinputTypesœ:[œDataœ,œDataFrameœ,œMessageœ],œtypeœ:œotherœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "ChatInput",
+            "id": "ChatInput-ySFTd",
+            "name": "message",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "input_value",
+            "id": "LanguageModelComponent-P3wkI",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-ChatInput-ySFTd{œdataTypeœ:œChatInputœ,œidœ:œChatInput-ySFTdœ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}-LanguageModelComponent-P3wkI{œfieldNameœ:œinput_valueœ,œidœ:œLanguageModelComponent-P3wkIœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "ChatInput-ySFTd",
+        "sourceHandle": "{œdataTypeœ:œChatInputœ,œidœ:œChatInput-ySFTdœ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "LanguageModelComponent-P3wkI",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œLanguageModelComponent-P3wkIœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "LanguageModelComponent",
+            "id": "LanguageModelComponent-su7FL",
+            "name": "text_output",
+            "output_types": [
+              "Message"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "input_value",
+            "id": "TextOutput-GOx8y",
+            "inputTypes": [
+              "Message"
+            ],
+            "type": "str"
+          }
+        },
+        "id": "reactflow__edge-LanguageModelComponent-su7FL{œdataTypeœ:œLanguageModelComponentœ,œidœ:œLanguageModelComponent-su7FLœ,œnameœ:œtext_outputœ,œoutput_typesœ:[œMessageœ]}-TextOutput-GOx8y{œfieldNameœ:œinput_valueœ,œidœ:œTextOutput-GOx8yœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "selected": false,
+        "source": "LanguageModelComponent-su7FL",
+        "sourceHandle": "{œdataTypeœ:œLanguageModelComponentœ,œidœ:œLanguageModelComponent-su7FLœ,œnameœ:œtext_outputœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "TextOutput-GOx8y",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œTextOutput-GOx8yœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+      }
+    ],
+    "nodes": [
+      {
+        "data": {
+          "id": "LanguageModelComponent-P3wkI",
+          "node": {
+            "base_classes": [
+              "LanguageModel",
+              "Message"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Runs a language model given a specified provider.",
+            "display_name": "Language Model",
+            "documentation": "https://docs.langflow.org/components-models",
+            "edited": false,
+            "field_order": [
+              "provider",
+              "model_name",
+              "api_key",
+              "input_value",
+              "system_message",
+              "stream",
+              "temperature"
+            ],
+            "frozen": false,
+            "icon": "brain-circuit",
+            "last_updated": "2025-12-25T11:12:17.563Z",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {
+              "keywords": [
+                "model",
+                "llm",
+                "language model",
+                "large language model"
+              ]
+            },
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Model Response",
+                "group_outputs": false,
+                "method": "text_response",
+                "name": "text_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              },
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Language Model",
+                "group_outputs": false,
+                "method": "build_model",
+                "name": "model_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "LanguageModel",
+                "tool_mode": true,
+                "types": [
+                  "LanguageModel"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "priority": 0,
+            "template": {
+              "_type": "Component",
+              "api_key": {
+                "_input_type": "SecretStrInput",
+                "advanced": false,
+                "display_name": "Google API Key",
+                "dynamic": false,
+                "info": "Model Provider API key",
+                "input_types": [],
+                "load_from_db": true,
+                "name": "api_key",
+                "password": true,
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "type": "str",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from typing import Any\n\nfrom langchain_anthropic import ChatAnthropic\nfrom langchain_google_genai import ChatGoogleGenerativeAI\nfrom langchain_openai import ChatOpenAI\n\nfrom langflow.base.models.anthropic_constants import ANTHROPIC_MODELS\nfrom langflow.base.models.google_generative_ai_constants import GOOGLE_GENERATIVE_AI_MODELS\nfrom langflow.base.models.model import LCModelComponent\nfrom langflow.base.models.openai_constants import OPENAI_CHAT_MODEL_NAMES, OPENAI_REASONING_MODEL_NAMES\nfrom langflow.field_typing import LanguageModel\nfrom langflow.field_typing.range_spec import RangeSpec\nfrom langflow.inputs.inputs import BoolInput\nfrom langflow.io import DropdownInput, MessageInput, MultilineInput, SecretStrInput, SliderInput\nfrom langflow.schema.dotdict import dotdict\n\n\nclass LanguageModelComponent(LCModelComponent):\n    display_name = \"Language Model\"\n    description = \"Runs a language model given a specified provider.\"\n    documentation: str = \"https://docs.langflow.org/components-models\"\n    icon = \"brain-circuit\"\n    category = \"models\"\n    priority = 0  # Set priority to 0 to make it appear first\n\n    inputs = [\n        DropdownInput(\n            name=\"provider\",\n            display_name=\"Model Provider\",\n            options=[\"OpenAI\", \"Anthropic\", \"Google\"],\n            value=\"OpenAI\",\n            info=\"Select the model provider\",\n            real_time_refresh=True,\n            options_metadata=[{\"icon\": \"OpenAI\"}, {\"icon\": \"Anthropic\"}, {\"icon\": \"GoogleGenerativeAI\"}],\n        ),\n        DropdownInput(\n            name=\"model_name\",\n            display_name=\"Model Name\",\n            options=OPENAI_CHAT_MODEL_NAMES + OPENAI_REASONING_MODEL_NAMES,\n            value=OPENAI_CHAT_MODEL_NAMES[0],\n            info=\"Select the model to use\",\n            real_time_refresh=True,\n        ),\n        SecretStrInput(\n            name=\"api_key\",\n            display_name=\"OpenAI API Key\",\n            info=\"Model Provider API key\",\n            required=False,\n            show=True,\n            real_time_refresh=True,\n        ),\n        MessageInput(\n            name=\"input_value\",\n            display_name=\"Input\",\n            info=\"The input text to send to the model\",\n        ),\n        MultilineInput(\n            name=\"system_message\",\n            display_name=\"System Message\",\n            info=\"A system message that helps set the behavior of the assistant\",\n            advanced=False,\n        ),\n        BoolInput(\n            name=\"stream\",\n            display_name=\"Stream\",\n            info=\"Whether to stream the response\",\n            value=False,\n            advanced=True,\n        ),\n        SliderInput(\n            name=\"temperature\",\n            display_name=\"Temperature\",\n            value=0.1,\n            info=\"Controls randomness in responses\",\n            range_spec=RangeSpec(min=0, max=1, step=0.01),\n            advanced=True,\n        ),\n    ]\n\n    def build_model(self) -> LanguageModel:\n        provider = self.provider\n        model_name = self.model_name\n        temperature = self.temperature\n        stream = self.stream\n\n        if provider == \"OpenAI\":\n            if not self.api_key:\n                msg = \"OpenAI API key is required when using OpenAI provider\"\n                raise ValueError(msg)\n\n            if model_name in OPENAI_REASONING_MODEL_NAMES:\n                # reasoning models do not support temperature (yet)\n                temperature = None\n\n            return ChatOpenAI(\n                model_name=model_name,\n                temperature=temperature,\n                streaming=stream,\n                openai_api_key=self.api_key,\n            )\n        if provider == \"Anthropic\":\n            if not self.api_key:\n                msg = \"Anthropic API key is required when using Anthropic provider\"\n                raise ValueError(msg)\n            return ChatAnthropic(\n                model=model_name,\n                temperature=temperature,\n                streaming=stream,\n                anthropic_api_key=self.api_key,\n            )\n        if provider == \"Google\":\n            if not self.api_key:\n                msg = \"Google API key is required when using Google provider\"\n                raise ValueError(msg)\n            return ChatGoogleGenerativeAI(\n                model=model_name,\n                temperature=temperature,\n                streaming=stream,\n                google_api_key=self.api_key,\n            )\n        msg = f\"Unknown provider: {provider}\"\n        raise ValueError(msg)\n\n    def update_build_config(self, build_config: dotdict, field_value: Any, field_name: str | None = None) -> dotdict:\n        if field_name == \"provider\":\n            if field_value == \"OpenAI\":\n                build_config[\"model_name\"][\"options\"] = OPENAI_CHAT_MODEL_NAMES + OPENAI_REASONING_MODEL_NAMES\n                build_config[\"model_name\"][\"value\"] = OPENAI_CHAT_MODEL_NAMES[0]\n                build_config[\"api_key\"][\"display_name\"] = \"OpenAI API Key\"\n            elif field_value == \"Anthropic\":\n                build_config[\"model_name\"][\"options\"] = ANTHROPIC_MODELS\n                build_config[\"model_name\"][\"value\"] = ANTHROPIC_MODELS[0]\n                build_config[\"api_key\"][\"display_name\"] = \"Anthropic API Key\"\n            elif field_value == \"Google\":\n                build_config[\"model_name\"][\"options\"] = GOOGLE_GENERATIVE_AI_MODELS\n                build_config[\"model_name\"][\"value\"] = GOOGLE_GENERATIVE_AI_MODELS[0]\n                build_config[\"api_key\"][\"display_name\"] = \"Google API Key\"\n        elif field_name == \"model_name\" and field_value.startswith(\"o1\") and self.provider == \"OpenAI\":\n            # Hide system_message for o1 models - currently unsupported\n            if \"system_message\" in build_config:\n                build_config[\"system_message\"][\"show\"] = False\n        elif field_name == \"model_name\" and not field_value.startswith(\"o1\") and \"system_message\" in build_config:\n            build_config[\"system_message\"][\"show\"] = True\n        return build_config\n"
+              },
+              "input_value": {
+                "_input_type": "MessageInput",
+                "advanced": false,
+                "display_name": "Input",
+                "dynamic": false,
+                "info": "The input text to send to the model",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "input_value",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "model_name": {
+                "_input_type": "DropdownInput",
+                "advanced": false,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Model Name",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Select the model to use",
+                "name": "model_name",
+                "options": [
+                  "gemini-1.5-pro",
+                  "gemini-1.5-flash",
+                  "gemini-1.5-flash-8b",
+                  "gemini-2.5-pro",
+                  "gemini-2.5-flash",
+                  "gemini-2.5-flash-lite",
+                  "gemini-2.0-flash-lite",
+                  "gemini-2.0-flash",
+                  "gemini-exp-1206",
+                  "gemini-2.0-flash-thinking-exp-01-21",
+                  "learnlm-1.5-pro-experimental",
+                  "gemma-2-2b",
+                  "gemma-2-9b",
+                  "gemma-2-27b"
+                ],
+                "options_metadata": [],
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "gemini-2.5-pro"
+              },
+              "provider": {
+                "_input_type": "DropdownInput",
+                "advanced": false,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Model Provider",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Select the model provider",
+                "name": "provider",
+                "options": [
+                  "OpenAI",
+                  "Anthropic",
+                  "Google"
+                ],
+                "options_metadata": [
+                  {
+                    "icon": "OpenAI"
+                  },
+                  {
+                    "icon": "Anthropic"
+                  },
+                  {
+                    "icon": "GoogleGenerativeAI"
+                  }
+                ],
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Google"
+              },
+              "stream": {
+                "_input_type": "BoolInput",
+                "advanced": true,
+                "display_name": "Stream",
+                "dynamic": false,
+                "info": "Whether to stream the response",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "stream",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "bool",
+                "value": false
+              },
+              "system_message": {
+                "_input_type": "MultilineInput",
+                "advanced": false,
+                "copy_field": false,
+                "display_name": "System Message",
+                "dynamic": false,
+                "info": "A system message that helps set the behavior of the assistant",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "multiline": true,
+                "name": "system_message",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Convert this user input into a prompt to generate a caption for the post with hashtags "
+              },
+              "temperature": {
+                "_input_type": "SliderInput",
+                "advanced": true,
+                "display_name": "Temperature",
+                "dynamic": false,
+                "info": "Controls randomness in responses",
+                "max_label": "",
+                "max_label_icon": "",
+                "min_label": "",
+                "min_label_icon": "",
+                "name": "temperature",
+                "placeholder": "",
+                "range_spec": {
+                  "max": 1,
+                  "min": 0,
+                  "step": 0.01,
+                  "step_type": "float"
+                },
+                "required": false,
+                "show": true,
+                "slider_buttons": false,
+                "slider_buttons_options": [],
+                "slider_input": false,
+                "title_case": false,
+                "tool_mode": false,
+                "type": "slider",
+                "value": 0.1
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "text_output",
+          "showNode": true,
+          "type": "LanguageModelComponent"
+        },
+        "dragging": false,
+        "id": "LanguageModelComponent-P3wkI",
+        "measured": {
+          "height": 533,
+          "width": 320
+        },
+        "position": {
+          "x": -1833.9230954606867,
+          "y": -564.2312998131372
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "LanguageModelComponent-su7FL",
+          "node": {
+            "base_classes": [
+              "LanguageModel",
+              "Message"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Runs a language model given a specified provider.",
+            "display_name": "Language Model",
+            "documentation": "https://docs.langflow.org/components-models",
+            "edited": false,
+            "field_order": [
+              "provider",
+              "model_name",
+              "api_key",
+              "input_value",
+              "system_message",
+              "stream",
+              "temperature"
+            ],
+            "frozen": false,
+            "icon": "brain-circuit",
+            "last_updated": "2025-12-25T11:12:17.565Z",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {
+              "keywords": [
+                "model",
+                "llm",
+                "language model",
+                "large language model"
+              ]
+            },
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Model Response",
+                "group_outputs": false,
+                "method": "text_response",
+                "name": "text_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              },
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Language Model",
+                "group_outputs": false,
+                "method": "build_model",
+                "name": "model_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "LanguageModel",
+                "tool_mode": true,
+                "types": [
+                  "LanguageModel"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "priority": 0,
+            "template": {
+              "_type": "Component",
+              "api_key": {
+                "_input_type": "SecretStrInput",
+                "advanced": false,
+                "display_name": "Google API Key",
+                "dynamic": false,
+                "info": "Model Provider API key",
+                "input_types": [],
+                "load_from_db": true,
+                "name": "api_key",
+                "password": true,
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "type": "str",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from typing import Any\n\nfrom langchain_anthropic import ChatAnthropic\nfrom langchain_google_genai import ChatGoogleGenerativeAI\nfrom langchain_openai import ChatOpenAI\n\nfrom langflow.base.models.anthropic_constants import ANTHROPIC_MODELS\nfrom langflow.base.models.google_generative_ai_constants import GOOGLE_GENERATIVE_AI_MODELS\nfrom langflow.base.models.model import LCModelComponent\nfrom langflow.base.models.openai_constants import OPENAI_CHAT_MODEL_NAMES, OPENAI_REASONING_MODEL_NAMES\nfrom langflow.field_typing import LanguageModel\nfrom langflow.field_typing.range_spec import RangeSpec\nfrom langflow.inputs.inputs import BoolInput\nfrom langflow.io import DropdownInput, MessageInput, MultilineInput, SecretStrInput, SliderInput\nfrom langflow.schema.dotdict import dotdict\n\n\nclass LanguageModelComponent(LCModelComponent):\n    display_name = \"Language Model\"\n    description = \"Runs a language model given a specified provider.\"\n    documentation: str = \"https://docs.langflow.org/components-models\"\n    icon = \"brain-circuit\"\n    category = \"models\"\n    priority = 0  # Set priority to 0 to make it appear first\n\n    inputs = [\n        DropdownInput(\n            name=\"provider\",\n            display_name=\"Model Provider\",\n            options=[\"OpenAI\", \"Anthropic\", \"Google\"],\n            value=\"OpenAI\",\n            info=\"Select the model provider\",\n            real_time_refresh=True,\n            options_metadata=[{\"icon\": \"OpenAI\"}, {\"icon\": \"Anthropic\"}, {\"icon\": \"GoogleGenerativeAI\"}],\n        ),\n        DropdownInput(\n            name=\"model_name\",\n            display_name=\"Model Name\",\n            options=OPENAI_CHAT_MODEL_NAMES + OPENAI_REASONING_MODEL_NAMES,\n            value=OPENAI_CHAT_MODEL_NAMES[0],\n            info=\"Select the model to use\",\n            real_time_refresh=True,\n        ),\n        SecretStrInput(\n            name=\"api_key\",\n            display_name=\"OpenAI API Key\",\n            info=\"Model Provider API key\",\n            required=False,\n            show=True,\n            real_time_refresh=True,\n        ),\n        MessageInput(\n            name=\"input_value\",\n            display_name=\"Input\",\n            info=\"The input text to send to the model\",\n        ),\n        MultilineInput(\n            name=\"system_message\",\n            display_name=\"System Message\",\n            info=\"A system message that helps set the behavior of the assistant\",\n            advanced=False,\n        ),\n        BoolInput(\n            name=\"stream\",\n            display_name=\"Stream\",\n            info=\"Whether to stream the response\",\n            value=False,\n            advanced=True,\n        ),\n        SliderInput(\n            name=\"temperature\",\n            display_name=\"Temperature\",\n            value=0.1,\n            info=\"Controls randomness in responses\",\n            range_spec=RangeSpec(min=0, max=1, step=0.01),\n            advanced=True,\n        ),\n    ]\n\n    def build_model(self) -> LanguageModel:\n        provider = self.provider\n        model_name = self.model_name\n        temperature = self.temperature\n        stream = self.stream\n\n        if provider == \"OpenAI\":\n            if not self.api_key:\n                msg = \"OpenAI API key is required when using OpenAI provider\"\n                raise ValueError(msg)\n\n            if model_name in OPENAI_REASONING_MODEL_NAMES:\n                # reasoning models do not support temperature (yet)\n                temperature = None\n\n            return ChatOpenAI(\n                model_name=model_name,\n                temperature=temperature,\n                streaming=stream,\n                openai_api_key=self.api_key,\n            )\n        if provider == \"Anthropic\":\n            if not self.api_key:\n                msg = \"Anthropic API key is required when using Anthropic provider\"\n                raise ValueError(msg)\n            return ChatAnthropic(\n                model=model_name,\n                temperature=temperature,\n                streaming=stream,\n                anthropic_api_key=self.api_key,\n            )\n        if provider == \"Google\":\n            if not self.api_key:\n                msg = \"Google API key is required when using Google provider\"\n                raise ValueError(msg)\n            return ChatGoogleGenerativeAI(\n                model=model_name,\n                temperature=temperature,\n                streaming=stream,\n                google_api_key=self.api_key,\n            )\n        msg = f\"Unknown provider: {provider}\"\n        raise ValueError(msg)\n\n    def update_build_config(self, build_config: dotdict, field_value: Any, field_name: str | None = None) -> dotdict:\n        if field_name == \"provider\":\n            if field_value == \"OpenAI\":\n                build_config[\"model_name\"][\"options\"] = OPENAI_CHAT_MODEL_NAMES + OPENAI_REASONING_MODEL_NAMES\n                build_config[\"model_name\"][\"value\"] = OPENAI_CHAT_MODEL_NAMES[0]\n                build_config[\"api_key\"][\"display_name\"] = \"OpenAI API Key\"\n            elif field_value == \"Anthropic\":\n                build_config[\"model_name\"][\"options\"] = ANTHROPIC_MODELS\n                build_config[\"model_name\"][\"value\"] = ANTHROPIC_MODELS[0]\n                build_config[\"api_key\"][\"display_name\"] = \"Anthropic API Key\"\n            elif field_value == \"Google\":\n                build_config[\"model_name\"][\"options\"] = GOOGLE_GENERATIVE_AI_MODELS\n                build_config[\"model_name\"][\"value\"] = GOOGLE_GENERATIVE_AI_MODELS[0]\n                build_config[\"api_key\"][\"display_name\"] = \"Google API Key\"\n        elif field_name == \"model_name\" and field_value.startswith(\"o1\") and self.provider == \"OpenAI\":\n            # Hide system_message for o1 models - currently unsupported\n            if \"system_message\" in build_config:\n                build_config[\"system_message\"][\"show\"] = False\n        elif field_name == \"model_name\" and not field_value.startswith(\"o1\") and \"system_message\" in build_config:\n            build_config[\"system_message\"][\"show\"] = True\n        return build_config\n"
+              },
+              "input_value": {
+                "_input_type": "MessageInput",
+                "advanced": false,
+                "display_name": "Input",
+                "dynamic": false,
+                "info": "The input text to send to the model",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "input_value",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "model_name": {
+                "_input_type": "DropdownInput",
+                "advanced": false,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Model Name",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Select the model to use",
+                "name": "model_name",
+                "options": [
+                  "gemini-1.5-pro",
+                  "gemini-1.5-flash",
+                  "gemini-1.5-flash-8b",
+                  "gemini-2.5-pro",
+                  "gemini-2.5-flash",
+                  "gemini-2.5-flash-lite",
+                  "gemini-2.0-flash-lite",
+                  "gemini-2.0-flash",
+                  "gemini-exp-1206",
+                  "gemini-2.0-flash-thinking-exp-01-21",
+                  "learnlm-1.5-pro-experimental",
+                  "gemma-2-2b",
+                  "gemma-2-9b",
+                  "gemma-2-27b"
+                ],
+                "options_metadata": [],
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "gemini-2.5-pro"
+              },
+              "provider": {
+                "_input_type": "DropdownInput",
+                "advanced": false,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Model Provider",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Select the model provider",
+                "name": "provider",
+                "options": [
+                  "OpenAI",
+                  "Anthropic",
+                  "Google"
+                ],
+                "options_metadata": [
+                  {
+                    "icon": "OpenAI"
+                  },
+                  {
+                    "icon": "Anthropic"
+                  },
+                  {
+                    "icon": "GoogleGenerativeAI"
+                  }
+                ],
+                "placeholder": "",
+                "real_time_refresh": true,
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Google"
+              },
+              "stream": {
+                "_input_type": "BoolInput",
+                "advanced": true,
+                "display_name": "Stream",
+                "dynamic": false,
+                "info": "Whether to stream the response",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "stream",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "bool",
+                "value": false
+              },
+              "system_message": {
+                "_input_type": "MultilineInput",
+                "advanced": false,
+                "copy_field": false,
+                "display_name": "System Message",
+                "dynamic": false,
+                "info": "A system message that helps set the behavior of the assistant",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "multiline": true,
+                "name": "system_message",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Convert the Prompt into a brief, make creative  post caption with hashtags which keep it nice and unique, give only one but the best one which should be ready to post. "
+              },
+              "temperature": {
+                "_input_type": "SliderInput",
+                "advanced": true,
+                "display_name": "Temperature",
+                "dynamic": false,
+                "info": "Controls randomness in responses",
+                "max_label": "",
+                "max_label_icon": "",
+                "min_label": "",
+                "min_label_icon": "",
+                "name": "temperature",
+                "placeholder": "",
+                "range_spec": {
+                  "max": 1,
+                  "min": 0,
+                  "step": 0.01,
+                  "step_type": "float"
+                },
+                "required": false,
+                "show": true,
+                "slider_buttons": false,
+                "slider_buttons_options": [],
+                "slider_input": false,
+                "title_case": false,
+                "tool_mode": false,
+                "type": "slider",
+                "value": 0.1
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "text_output",
+          "showNode": true,
+          "type": "LanguageModelComponent"
+        },
+        "dragging": false,
+        "id": "LanguageModelComponent-su7FL",
+        "measured": {
+          "height": 533,
+          "width": 320
+        },
+        "position": {
+          "x": -1371.0759682467744,
+          "y": -592.7306944920881
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "TextInput-XcLCC",
+          "node": {
+            "base_classes": [
+              "Message"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Get user text inputs.",
+            "display_name": "Text Input",
+            "documentation": "https://docs.langflow.org/components-io#text-input",
+            "edited": false,
+            "field_order": [
+              "input_value"
+            ],
+            "frozen": false,
+            "icon": "type",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Output Text",
+                "group_outputs": false,
+                "method": "text_response",
+                "name": "text",
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.base.io.text import TextComponent\nfrom langflow.io import MultilineInput, Output\nfrom langflow.schema.message import Message\n\n\nclass TextInputComponent(TextComponent):\n    display_name = \"Text Input\"\n    description = \"Get user text inputs.\"\n    documentation: str = \"https://docs.langflow.org/components-io#text-input\"\n    icon = \"type\"\n    name = \"TextInput\"\n\n    inputs = [\n        MultilineInput(\n            name=\"input_value\",\n            display_name=\"Text\",\n            info=\"Text to be passed as input.\",\n        ),\n    ]\n    outputs = [\n        Output(display_name=\"Output Text\", name=\"text\", method=\"text_response\"),\n    ]\n\n    def text_response(self) -> Message:\n        return Message(\n            text=self.input_value,\n        )\n"
+              },
+              "input_value": {
+                "_input_type": "MultilineInput",
+                "advanced": false,
+                "copy_field": false,
+                "display_name": "Text",
+                "dynamic": false,
+                "info": "Text to be passed as input.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "multiline": true,
+                "name": "input_value",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "TextInput"
+        },
+        "dragging": false,
+        "id": "TextInput-XcLCC",
+        "measured": {
+          "height": 203,
+          "width": 320
+        },
+        "position": {
+          "x": -1975.7388219380362,
+          "y": 97.68513229353938
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "TextOutput-GOx8y",
+          "node": {
+            "base_classes": [
+              "Message"
+            ],
+            "beta": false,
+            "category": "input_output",
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Sends text output via API.",
+            "display_name": "Text Output",
+            "documentation": "https://docs.langflow.org/components-io#text-output",
+            "edited": false,
+            "field_order": [
+              "input_value"
+            ],
+            "frozen": false,
+            "icon": "type",
+            "key": "TextOutput",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Output Text",
+                "group_outputs": false,
+                "method": "text_response",
+                "name": "text",
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "score": 0.0026904540161865127,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.base.io.text import TextComponent\nfrom langflow.io import MultilineInput, Output\nfrom langflow.schema.message import Message\n\n\nclass TextOutputComponent(TextComponent):\n    display_name = \"Text Output\"\n    description = \"Sends text output via API.\"\n    documentation: str = \"https://docs.langflow.org/components-io#text-output\"\n    icon = \"type\"\n    name = \"TextOutput\"\n\n    inputs = [\n        MultilineInput(\n            name=\"input_value\",\n            display_name=\"Inputs\",\n            info=\"Text to be passed as output.\",\n        ),\n    ]\n    outputs = [\n        Output(display_name=\"Output Text\", name=\"text\", method=\"text_response\"),\n    ]\n\n    def text_response(self) -> Message:\n        message = Message(\n            text=self.input_value,\n        )\n        self.status = self.input_value\n        return message\n"
+              },
+              "input_value": {
+                "_input_type": "MultilineInput",
+                "advanced": false,
+                "copy_field": false,
+                "display_name": "Inputs",
+                "dynamic": false,
+                "info": "Text to be passed as output.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "multiline": true,
+                "name": "input_value",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Work smarter, not harder. 🚀 FireBot takes over your manual tasks so your team can focus on what truly matters—speed, precision, and results. Automate today and unlock your productivity advantage. \n\n#FireBot #AutomationTools #WorkSmarter #ProductivityBoost #BusinessAutomation #TeamEfficiency #TechSolutions #DigitalWorkflow #SmartWorkflows"
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "TextOutput"
+        },
+        "dragging": false,
+        "id": "TextOutput-GOx8y",
+        "measured": {
+          "height": 203,
+          "width": 320
+        },
+        "position": {
+          "x": -881.0902904956627,
+          "y": -29.718033718901165
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "ChatInput-ySFTd",
+          "node": {
+            "base_classes": [
+              "Message"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Get chat inputs from the Playground.",
+            "display_name": "Chat Input",
+            "documentation": "https://docs.langflow.org/components-io#chat-input",
+            "edited": false,
+            "field_order": [
+              "input_value",
+              "should_store_message",
+              "sender",
+              "sender_name",
+              "session_id",
+              "files"
+            ],
+            "frozen": false,
+            "icon": "MessagesSquare",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": true,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Chat Message",
+                "group_outputs": false,
+                "method": "message_response",
+                "name": "message",
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.base.data.utils import IMG_FILE_TYPES, TEXT_FILE_TYPES\nfrom langflow.base.io.chat import ChatComponent\nfrom langflow.inputs.inputs import BoolInput\nfrom langflow.io import (\n    DropdownInput,\n    FileInput,\n    MessageTextInput,\n    MultilineInput,\n    Output,\n)\nfrom langflow.schema.message import Message\nfrom langflow.utils.constants import (\n    MESSAGE_SENDER_AI,\n    MESSAGE_SENDER_NAME_USER,\n    MESSAGE_SENDER_USER,\n)\n\n\nclass ChatInput(ChatComponent):\n    display_name = \"Chat Input\"\n    description = \"Get chat inputs from the Playground.\"\n    documentation: str = \"https://docs.langflow.org/components-io#chat-input\"\n    icon = \"MessagesSquare\"\n    name = \"ChatInput\"\n    minimized = True\n\n    inputs = [\n        MultilineInput(\n            name=\"input_value\",\n            display_name=\"Input Text\",\n            value=\"\",\n            info=\"Message to be passed as input.\",\n            input_types=[],\n        ),\n        BoolInput(\n            name=\"should_store_message\",\n            display_name=\"Store Messages\",\n            info=\"Store the message in the history.\",\n            value=True,\n            advanced=True,\n        ),\n        DropdownInput(\n            name=\"sender\",\n            display_name=\"Sender Type\",\n            options=[MESSAGE_SENDER_AI, MESSAGE_SENDER_USER],\n            value=MESSAGE_SENDER_USER,\n            info=\"Type of sender.\",\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"sender_name\",\n            display_name=\"Sender Name\",\n            info=\"Name of the sender.\",\n            value=MESSAGE_SENDER_NAME_USER,\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"session_id\",\n            display_name=\"Session ID\",\n            info=\"The session ID of the chat. If empty, the current session ID parameter will be used.\",\n            advanced=True,\n        ),\n        FileInput(\n            name=\"files\",\n            display_name=\"Files\",\n            file_types=TEXT_FILE_TYPES + IMG_FILE_TYPES,\n            info=\"Files to be sent with the message.\",\n            advanced=True,\n            is_list=True,\n            temp_file=True,\n        ),\n    ]\n    outputs = [\n        Output(display_name=\"Chat Message\", name=\"message\", method=\"message_response\"),\n    ]\n\n    async def message_response(self) -> Message:\n        # Ensure files is a list and filter out empty/None values\n        files = self.files if self.files else []\n        if files and not isinstance(files, list):\n            files = [files]\n        files = [f for f in files if f is not None and f != \"\"]\n\n        message = await Message.create(\n            text=self.input_value,\n            sender=self.sender,\n            sender_name=self.sender_name,\n            session_id=self.session_id,\n            files=files,\n        )\n        if self.session_id and isinstance(message, Message) and self.should_store_message:\n            stored_message = await self.send_message(\n                message,\n            )\n            self.message.value = stored_message\n            message = stored_message\n\n        self.status = message\n        return message\n"
+              },
+              "files": {
+                "_input_type": "FileInput",
+                "advanced": true,
+                "display_name": "Files",
+                "dynamic": false,
+                "fileTypes": [
+                  "csv",
+                  "json",
+                  "pdf",
+                  "txt",
+                  "md",
+                  "mdx",
+                  "yaml",
+                  "yml",
+                  "xml",
+                  "html",
+                  "htm",
+                  "docx",
+                  "py",
+                  "sh",
+                  "sql",
+                  "js",
+                  "ts",
+                  "tsx",
+                  "jpg",
+                  "jpeg",
+                  "png",
+                  "bmp",
+                  "image"
+                ],
+                "file_path": "",
+                "info": "Files to be sent with the message.",
+                "list": true,
+                "list_add_label": "Add More",
+                "name": "files",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "temp_file": true,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "file",
+                "value": ""
+              },
+              "input_value": {
+                "_input_type": "MultilineInput",
+                "advanced": false,
+                "copy_field": false,
+                "display_name": "Input Text",
+                "dynamic": false,
+                "info": "Message to be passed as input.",
+                "input_types": [],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "multiline": true,
+                "name": "input_value",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "sender": {
+                "_input_type": "DropdownInput",
+                "advanced": true,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Sender Type",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Type of sender.",
+                "name": "sender",
+                "options": [
+                  "Machine",
+                  "User"
+                ],
+                "options_metadata": [],
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "User"
+              },
+              "sender_name": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Sender Name",
+                "dynamic": false,
+                "info": "Name of the sender.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "sender_name",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "User"
+              },
+              "session_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Session ID",
+                "dynamic": false,
+                "info": "The session ID of the chat. If empty, the current session ID parameter will be used.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "session_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "should_store_message": {
+                "_input_type": "BoolInput",
+                "advanced": true,
+                "display_name": "Store Messages",
+                "dynamic": false,
+                "info": "Store the message in the history.",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "should_store_message",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "bool",
+                "value": true
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": false,
+          "type": "ChatInput"
+        },
+        "dragging": false,
+        "id": "ChatInput-ySFTd",
+        "measured": {
+          "height": 48,
+          "width": 192
+        },
+        "position": {
+          "x": -2199.334305001171,
+          "y": -196.05693561898866
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "ChatOutput-g0wI8",
+          "node": {
+            "base_classes": [
+              "Message"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Display a chat message in the Playground.",
+            "display_name": "Chat Output",
+            "documentation": "https://docs.langflow.org/components-io#chat-output",
+            "edited": false,
+            "field_order": [
+              "input_value",
+              "should_store_message",
+              "sender",
+              "sender_name",
+              "session_id",
+              "data_template"
+            ],
+            "frozen": false,
+            "icon": "MessagesSquare",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": true,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Output Message",
+                "group_outputs": false,
+                "method": "message_response",
+                "name": "message",
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from collections.abc import Generator\nfrom typing import Any\n\nimport orjson\nfrom fastapi.encoders import jsonable_encoder\n\nfrom langflow.base.io.chat import ChatComponent\nfrom langflow.helpers.data import safe_convert\nfrom langflow.inputs.inputs import BoolInput, DropdownInput, HandleInput, MessageTextInput\nfrom langflow.schema.data import Data\nfrom langflow.schema.dataframe import DataFrame\nfrom langflow.schema.message import Message\nfrom langflow.schema.properties import Source\nfrom langflow.template.field.base import Output\nfrom langflow.utils.constants import (\n    MESSAGE_SENDER_AI,\n    MESSAGE_SENDER_NAME_AI,\n    MESSAGE_SENDER_USER,\n)\n\n\nclass ChatOutput(ChatComponent):\n    display_name = \"Chat Output\"\n    description = \"Display a chat message in the Playground.\"\n    documentation: str = \"https://docs.langflow.org/components-io#chat-output\"\n    icon = \"MessagesSquare\"\n    name = \"ChatOutput\"\n    minimized = True\n\n    inputs = [\n        HandleInput(\n            name=\"input_value\",\n            display_name=\"Inputs\",\n            info=\"Message to be passed as output.\",\n            input_types=[\"Data\", \"DataFrame\", \"Message\"],\n            required=True,\n        ),\n        BoolInput(\n            name=\"should_store_message\",\n            display_name=\"Store Messages\",\n            info=\"Store the message in the history.\",\n            value=True,\n            advanced=True,\n        ),\n        DropdownInput(\n            name=\"sender\",\n            display_name=\"Sender Type\",\n            options=[MESSAGE_SENDER_AI, MESSAGE_SENDER_USER],\n            value=MESSAGE_SENDER_AI,\n            advanced=True,\n            info=\"Type of sender.\",\n        ),\n        MessageTextInput(\n            name=\"sender_name\",\n            display_name=\"Sender Name\",\n            info=\"Name of the sender.\",\n            value=MESSAGE_SENDER_NAME_AI,\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"session_id\",\n            display_name=\"Session ID\",\n            info=\"The session ID of the chat. If empty, the current session ID parameter will be used.\",\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"data_template\",\n            display_name=\"Data Template\",\n            value=\"{text}\",\n            advanced=True,\n            info=\"Template to convert Data to Text. If left empty, it will be dynamically set to the Data's text key.\",\n        ),\n    ]\n    outputs = [\n        Output(\n            display_name=\"Output Message\",\n            name=\"message\",\n            method=\"message_response\",\n        ),\n    ]\n\n    def _build_source(self, id_: str | None, display_name: str | None, source: str | None) -> Source:\n        source_dict = {}\n        if id_:\n            source_dict[\"id\"] = id_\n        if display_name:\n            source_dict[\"display_name\"] = display_name\n        if source:\n            # Handle case where source is a ChatOpenAI object\n            if hasattr(source, \"model_name\"):\n                source_dict[\"source\"] = source.model_name\n            elif hasattr(source, \"model\"):\n                source_dict[\"source\"] = str(source.model)\n            else:\n                source_dict[\"source\"] = str(source)\n        return Source(**source_dict)\n\n    async def message_response(self) -> Message:\n        # First convert the input to string if needed\n        text = self.convert_to_string()\n\n        # Get source properties\n        source, _icon, display_name, source_id = self.get_properties_from_source_component()\n\n        # Create or use existing Message object\n        if isinstance(self.input_value, Message):\n            message = self.input_value\n            # Update message properties\n            message.text = text\n        else:\n            message = Message(text=text)\n\n        # Set message properties\n        message.sender = self.sender\n        message.sender_name = self.sender_name\n        message.session_id = self.session_id\n        message.flow_id = self.graph.flow_id if hasattr(self, \"graph\") else None\n        message.properties.source = self._build_source(source_id, display_name, source)\n\n        # Store message if needed\n        if self.session_id and self.should_store_message:\n            stored_message = await self.send_message(message)\n            self.message.value = stored_message\n            message = stored_message\n\n        self.status = message\n        return message\n\n    def _serialize_data(self, data: Data) -> str:\n        \"\"\"Serialize Data object to JSON string.\"\"\"\n        # Convert data.data to JSON-serializable format\n        serializable_data = jsonable_encoder(data.data)\n        # Serialize with orjson, enabling pretty printing with indentation\n        json_bytes = orjson.dumps(serializable_data, option=orjson.OPT_INDENT_2)\n        # Convert bytes to string and wrap in Markdown code blocks\n        return \"```json\\n\" + json_bytes.decode(\"utf-8\") + \"\\n```\"\n\n    def _validate_input(self) -> None:\n        \"\"\"Validate the input data and raise ValueError if invalid.\"\"\"\n        if self.input_value is None:\n            msg = \"Input data cannot be None\"\n            raise ValueError(msg)\n        if isinstance(self.input_value, list) and not all(\n            isinstance(item, Message | Data | DataFrame | str) for item in self.input_value\n        ):\n            invalid_types = [\n                type(item).__name__\n                for item in self.input_value\n                if not isinstance(item, Message | Data | DataFrame | str)\n            ]\n            msg = f\"Expected Data or DataFrame or Message or str, got {invalid_types}\"\n            raise TypeError(msg)\n        if not isinstance(\n            self.input_value,\n            Message | Data | DataFrame | str | list | Generator | type(None),\n        ):\n            type_name = type(self.input_value).__name__\n            msg = f\"Expected Data or DataFrame or Message or str, Generator or None, got {type_name}\"\n            raise TypeError(msg)\n\n    def convert_to_string(self) -> str | Generator[Any, None, None]:\n        \"\"\"Convert input data to string with proper error handling.\"\"\"\n        self._validate_input()\n        if isinstance(self.input_value, list):\n            clean_data: bool = getattr(self, \"clean_data\", False)\n            return \"\\n\".join([safe_convert(item, clean_data=clean_data) for item in self.input_value])\n        if isinstance(self.input_value, Generator):\n            return self.input_value\n        return safe_convert(self.input_value)\n"
+              },
+              "data_template": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Data Template",
+                "dynamic": false,
+                "info": "Template to convert Data to Text. If left empty, it will be dynamically set to the Data's text key.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "data_template",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "{text}"
+              },
+              "input_value": {
+                "_input_type": "HandleInput",
+                "advanced": false,
+                "display_name": "Inputs",
+                "dynamic": false,
+                "info": "Message to be passed as output.",
+                "input_types": [
+                  "Data",
+                  "DataFrame",
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "input_value",
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              },
+              "sender": {
+                "_input_type": "DropdownInput",
+                "advanced": true,
+                "combobox": false,
+                "dialog_inputs": {},
+                "display_name": "Sender Type",
+                "dynamic": false,
+                "external_options": {},
+                "info": "Type of sender.",
+                "name": "sender",
+                "options": [
+                  "Machine",
+                  "User"
+                ],
+                "options_metadata": [],
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "toggle": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Machine"
+              },
+              "sender_name": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Sender Name",
+                "dynamic": false,
+                "info": "Name of the sender.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "sender_name",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "AI"
+              },
+              "session_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Session ID",
+                "dynamic": false,
+                "info": "The session ID of the chat. If empty, the current session ID parameter will be used.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "session_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "should_store_message": {
+                "_input_type": "BoolInput",
+                "advanced": true,
+                "display_name": "Store Messages",
+                "dynamic": false,
+                "info": "Store the message in the history.",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "should_store_message",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "bool",
+                "value": true
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "message",
+          "showNode": false,
+          "type": "ChatOutput"
+        },
+        "dragging": false,
+        "id": "ChatOutput-g0wI8",
+        "measured": {
+          "height": 48,
+          "width": 192
+        },
+        "position": {
+          "x": -536.1442394574209,
+          "y": 190.82006180345883
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "LinkedInLoginComponent-orBme",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Generates LinkedIn Login URL and exchanges OAuth code for access token + user URN.",
+            "display_name": "LinkedIn Login",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "client_id",
+              "client_secret",
+              "redirect_uri",
+              "oauth_code"
+            ],
+            "frozen": false,
+            "icon": "linkedin",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Login URL",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "build_login_url",
+                "name": "login_url",
+                "options": null,
+                "required_inputs": null,
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              },
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Token Result",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "exchange_token",
+                "name": "token_result",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "client_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "LinkedIn Client ID",
+                "dynamic": false,
+                "info": "Get this from LinkedIn Developer Portal → App Settings.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "client_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "client_secret": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "LinkedIn Client Secret",
+                "dynamic": false,
+                "info": "Get this from LinkedIn Developer Portal → App Settings.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "client_secret",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import base64\r\nimport json\r\nimport httpx\r\nfrom urllib.parse import urlencode\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass LinkedInLoginComponent(Component):\r\n    display_name = \"LinkedIn Login\"\r\n    description = \"Generates LinkedIn Login URL and exchanges OAuth code for access token + user URN.\"\r\n    icon = \"linkedin\"\r\n    name = \"LinkedInLoginComponent\"\r\n\r\n    # -------------------------------------------------------\r\n    # User Inputs\r\n    # -------------------------------------------------------\r\n    inputs = [\r\n        MessageTextInput(\r\n            name=\"client_id\",\r\n            display_name=\"LinkedIn Client ID\",\r\n            info=\"Get this from LinkedIn Developer Portal → App Settings.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"client_secret\",\r\n            display_name=\"LinkedIn Client Secret\",\r\n            info=\"Get this from LinkedIn Developer Portal → App Settings.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"redirect_uri\",\r\n            display_name=\"Redirect URI\",\r\n            value=\"http://localhost:7860/oauth/linkedin/callback\",\r\n            info=\"Must be added in LinkedIn App → OAuth 2.0 Redirect URLs.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"oauth_code\",\r\n            display_name=\"Authorization Code\",\r\n            info=\"Paste the `code` from LinkedIn callback URL here.\",\r\n            tool_mode=True,\r\n        ),\r\n    ]\r\n\r\n    # -------------------------------------------------------\r\n    # Outputs\r\n    # -------------------------------------------------------\r\n    outputs = [\r\n        Output(display_name=\"Login URL\", name=\"login_url\", method=\"build_login_url\"),\r\n        Output(display_name=\"Token Result\", name=\"token_result\", method=\"exchange_token\"),\r\n    ]\r\n\r\n    # -------------------------------------------------------\r\n    # Build Login URL\r\n    # -------------------------------------------------------\r\n    def build_login_url(self) -> Data:\r\n        params = {\r\n            \"response_type\": \"code\",\r\n            \"client_id\": self.client_id,\r\n            \"redirect_uri\": self.redirect_uri,\r\n            \"scope\": \"openid profile w_member_social\",\r\n        }\r\n\r\n        url = f\"https://www.linkedin.com/oauth/v2/authorization?{urlencode(params)}\"\r\n\r\n        return Data(\r\n            value={\r\n                \"login_url\": url,\r\n                \"instructions\": (\r\n                    \"1. Open the login_url in browser.\\n\"\r\n                    \"2. Log in with LinkedIn.\\n\"\r\n                    \"3. Copy the `code` from redirected URL and paste into 'Authorization Code' input.\\n\"\r\n                    \"4. Run the 'Token Result' output.\"\r\n                ),\r\n            }\r\n        )\r\n\r\n    # -------------------------------------------------------\r\n    # Helper: Decode ID Token (JWT)\r\n    # -------------------------------------------------------\r\n    def decode_jwt(self, jwt_token: str):\r\n        try:\r\n            parts = jwt_token.split(\".\")\r\n            if len(parts) != 3:\r\n                return None\r\n\r\n            payload = parts[1]\r\n            padded = payload + \"=\" * (4 - len(payload) % 4)\r\n            decoded = base64.urlsafe_b64decode(padded)\r\n            return json.loads(decoded)\r\n        except:\r\n            return None\r\n\r\n    # -------------------------------------------------------\r\n    # Exchange Code for Access Token\r\n    # -------------------------------------------------------\r\n    def exchange_token(self) -> Data:\r\n        if not self.oauth_code.strip():\r\n            return Data(value={\"error\": \"Missing authorization code.\"})\r\n\r\n        token_url = \"https://www.linkedin.com/oauth/v2/accessToken\"\r\n\r\n        payload = {\r\n            \"grant_type\": \"authorization_code\",\r\n            \"code\": self.oauth_code.strip(),\r\n            \"redirect_uri\": self.redirect_uri,\r\n            \"client_id\": self.client_id,\r\n            \"client_secret\": self.client_secret,\r\n        }\r\n\r\n        headers = {\"Content-Type\": \"application/x-www-form-urlencoded\"}\r\n\r\n        # -----------------------------\r\n        # Request Access Token\r\n        # -----------------------------\r\n        with httpx.Client(timeout=30) as client:\r\n            res = client.post(token_url, data=payload, headers=headers)\r\n\r\n        if res.status_code != 200:\r\n            return Data(value={\"error\": \"Token exchange failed.\", \"response\": res.text})\r\n\r\n        token_data = res.json()\r\n\r\n        access_token = token_data.get(\"access_token\")\r\n        id_token = token_data.get(\"id_token\")\r\n\r\n        # -----------------------------\r\n        # Decode ID Token (Get User ID)\r\n        # -----------------------------\r\n        decoded = self.decode_jwt(id_token)\r\n        if not decoded:\r\n            return Data(value={\"error\": \"Failed to decode ID token.\", \"token_data\": token_data})\r\n\r\n        user_id = decoded.get(\"sub\")  # LinkedIn unique person ID\r\n        person_urn = f\"urn:li:person:{user_id}\"\r\n\r\n        return Data(\r\n            value={\r\n                \"access_token\": access_token,\r\n                \"id_token\": id_token,\r\n                \"decoded_id_token\": decoded,\r\n                \"person_id\": user_id,\r\n                \"person_urn\": person_urn,\r\n                \"expires_in\": token_data.get(\"expires_in\"),\r\n                \"instructions\": \"Use person_urn + access_token in the LinkedIn Post Component.\",\r\n            }\r\n        )\r\n"
+              },
+              "oauth_code": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Authorization Code",
+                "dynamic": false,
+                "info": "Paste the `code` from LinkedIn callback URL here.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "oauth_code",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "redirect_uri": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Redirect URI",
+                "dynamic": false,
+                "info": "Must be added in LinkedIn App → OAuth 2.0 Redirect URLs.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "redirect_uri",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "token_result",
+          "showNode": true,
+          "type": "LinkedInLoginComponent"
+        },
+        "dragging": false,
+        "id": "LinkedInLoginComponent-orBme",
+        "measured": {
+          "height": 468,
+          "width": 320
+        },
+        "position": {
+          "x": 380.79869540936636,
+          "y": -226.13281654389436
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "FacebookPostComponent-FcOl1",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Posts one or two images to Facebook using ANY public URL, including Google Drive.",
+            "display_name": "Facebook Multi-URL Image Poster",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "image_url_1",
+              "image_url_2",
+              "message_text",
+              "page_access_token",
+              "page_id"
+            ],
+            "frozen": false,
+            "icon": "facebook",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Post Result",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "post_to_facebook",
+                "name": "output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import re\r\nimport httpx\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass FacebookPostComponent(Component):\r\n    display_name = \"Facebook Multi-URL Image Poster\"\r\n    description = \"Posts one or two images to Facebook using ANY public URL, including Google Drive.\"\r\n    icon = \"facebook\"\r\n    name = \"FacebookPostComponent\"\r\n\r\n    # ----------- Inputs -----------\r\n    inputs = [\r\n        MessageTextInput(\r\n            name=\"image_url_1\",\r\n            display_name=\"Image URL 1\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"image_url_2\",\r\n            display_name=\"Image URL 2 (Optional)\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"message_text\",\r\n            display_name=\"Message\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"page_access_token\",\r\n            display_name=\"Page Access Token\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"page_id\",\r\n            display_name=\"Page ID\",\r\n            tool_mode=True,\r\n        ),\r\n    ]\r\n\r\n    outputs = [\r\n        Output(\r\n            display_name=\"Post Result\",\r\n            name=\"output\",\r\n            method=\"post_to_facebook\",\r\n        ),\r\n    ]\r\n\r\n    # ----------- Convert GDrive -> Direct Image URL -----------\r\n    def convert_drive_url(self, url: str):\r\n        gdrive_pattern = r\"https://drive\\.google\\.com/file/d/([^/]+)/\"\r\n        match = re.search(gdrive_pattern, url)\r\n\r\n        if match:\r\n            file_id = match.group(1)\r\n            return f\"https://drive.google.com/uc?export=download&id={file_id}\"\r\n\r\n        return url  # normal URL stays same\r\n\r\n    # ----------- Main Posting Logic -----------\r\n    async def post_to_facebook(self) -> Data:\r\n\r\n        # Collect valid URLs\r\n        urls = []\r\n        if self.image_url_1:\r\n            urls.append(self.convert_drive_url(self.image_url_1))\r\n        if self.image_url_2:\r\n            urls.append(self.convert_drive_url(self.image_url_2))\r\n\r\n        message = self.message_text\r\n        token = self.page_access_token\r\n        page_id = self.page_id\r\n\r\n        uploaded_ids = []\r\n\r\n        async with httpx.AsyncClient(timeout=60, follow_redirects=True) as client:\r\n\r\n            # Upload each image\r\n            for url in urls:\r\n\r\n                upload_url = f\"https://graph.facebook.com/v19.0/{page_id}/photos\"\r\n\r\n                data = {\r\n                    \"url\": url,\r\n                    \"published\": \"false\",\r\n                    \"access_token\": token,\r\n                }\r\n\r\n                resp = await client.post(upload_url, data=data)\r\n\r\n                if resp.is_error:\r\n                    return Data(\r\n                        value={\r\n                            \"error\": \"Image Upload Failed\",\r\n                            \"image_url\": url,\r\n                            \"details\": resp.text,\r\n                        }\r\n                    )\r\n\r\n                media_id = resp.json().get(\"id\")\r\n                uploaded_ids.append(media_id)\r\n\r\n            # Publish post\r\n            publish_url = f\"https://graph.facebook.com/v19.0/{page_id}/feed\"\r\n\r\n            payload = {\r\n                \"message\": message,\r\n                \"access_token\": token,\r\n            }\r\n\r\n            # Attach uploaded media\r\n            for idx, mid in enumerate(uploaded_ids):\r\n                payload[f\"attached_media[{idx}][media_fbid]\"] = mid\r\n\r\n            publish_resp = await client.post(publish_url, data=payload)\r\n\r\n            return Data(\r\n                value={\r\n                    \"uploaded_media_ids\": uploaded_ids,\r\n                    \"publish_result\": publish_resp.json(),\r\n                }\r\n            )\r\n"
+              },
+              "image_url_1": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 1",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_1",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "image_url_2": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 2 (Optional)",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_2",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "message_text": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Message",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "message_text",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "page_access_token": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Page Access Token",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "page_access_token",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "page_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Page ID",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "page_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "FacebookPostComponent"
+        },
+        "dragging": false,
+        "id": "FacebookPostComponent-FcOl1",
+        "measured": {
+          "height": 550,
+          "width": 320
+        },
+        "position": {
+          "x": -322.57258295280315,
+          "y": -399.9353856382016
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "LinkedInPostComponent-BeF6l",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Posts one or two images to LinkedIn using public URLs. Supports Google Drive links.",
+            "display_name": "LinkedIn Multi-Image Poster",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "image_url_1",
+              "image_url_2",
+              "caption_text",
+              "access_token",
+              "person_urn"
+            ],
+            "frozen": false,
+            "icon": "linkedin",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Post Result",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "post_to_linkedin",
+                "name": "output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "access_token": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "LinkedIn Access Token",
+                "dynamic": false,
+                "info": "OAuth token with w_member_social permission.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "access_token",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "caption_text": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Caption",
+                "dynamic": false,
+                "info": "Caption text for the LinkedIn post.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "caption_text",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import re\r\nimport httpx\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass LinkedInPostComponent(Component):\r\n    display_name = \"LinkedIn Multi-Image Poster\"\r\n    description = \"Posts one or two images to LinkedIn using public URLs. Supports Google Drive links.\"\r\n    icon = \"linkedin\"\r\n    name = \"LinkedInPostComponent\"\r\n\r\n    # ----------- Inputs -----------\r\n    inputs = [\r\n        MessageTextInput(\r\n            name=\"image_url_1\",\r\n            display_name=\"Image URL 1\",\r\n            info=\"Paste public image URL 1 (Google Drive links supported).\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"image_url_2\",\r\n            display_name=\"Image URL 2 (Optional)\",\r\n            info=\"Paste public image URL 2 (optional).\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"caption_text\",\r\n            display_name=\"Caption\",\r\n            info=\"Caption text for the LinkedIn post.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"access_token\",\r\n            display_name=\"LinkedIn Access Token\",\r\n            info=\"OAuth token with w_member_social permission.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"person_urn\",\r\n            display_name=\"Person URN\",\r\n            info=\"Format: urn:li:person:XXXX\",\r\n            tool_mode=True,\r\n        ),\r\n    ]\r\n\r\n    outputs = [\r\n        Output(display_name=\"Post Result\", name=\"output\", method=\"post_to_linkedin\"),\r\n    ]\r\n\r\n    # ----------- Convert Google Drive URL to Direct Link -----------\r\n    def convert_drive_url(self, url: str):\r\n        pattern = r\"https://drive\\.google\\.com/file/d/([^/]+)/\"\r\n        match = re.search(pattern, url)\r\n        if match:\r\n            file_id = match.group(1)\r\n            return f\"https://drive.google.com/uc?export=download&id={file_id}\"\r\n        return url\r\n\r\n    # ----------- Download image bytes -----------\r\n    async def _download_image(self, url: str):\r\n        async with httpx.AsyncClient(timeout=40, follow_redirects=True) as client:\r\n            res = await client.get(url)\r\n        if res.is_error:\r\n            return None\r\n        return res.content\r\n\r\n    # ----------- Register LinkedIn Upload -----------\r\n    async def _register_upload(self, token: str, author_urn: str):\r\n        url = \"https://api.linkedin.com/v2/assets?action=registerUpload\"\r\n\r\n        payload = {\r\n            \"registerUploadRequest\": {\r\n                \"owner\": author_urn,\r\n                \"recipes\": [\"urn:li:digitalmediaRecipe:feedshare-image\"],\r\n                \"serviceRelationships\": [\r\n                    {\r\n                        \"identifier\": \"urn:li:userGeneratedContent\",\r\n                        \"relationshipType\": \"OWNER\"\r\n                    }\r\n                ]\r\n            }\r\n        }\r\n\r\n        headers = {\r\n            \"Authorization\": f\"Bearer {token}\",\r\n            \"Content-Type\": \"application/json\",\r\n            \"X-Restli-Protocol-Version\": \"2.0.0\",\r\n        }\r\n\r\n        async with httpx.AsyncClient(timeout=40) as client:\r\n            res = await client.post(url, json=payload, headers=headers)\r\n\r\n        if res.is_error:\r\n            return None\r\n\r\n        return res.json()\r\n\r\n    # ----------- Upload bytes to LinkedIn -----------\r\n    async def _upload_image(self, upload_url: str, image_bytes: bytes):\r\n        async with httpx.AsyncClient(timeout=40) as client:\r\n            res = await client.put(upload_url, content=image_bytes, headers={\r\n                \"Content-Type\": \"application/octet-stream\"\r\n            })\r\n        return res.status_code in [200, 201, 202]\r\n\r\n    # ----------- Create LinkedIn Post -----------\r\n    async def _create_post(self, token: str, author: str, asset_urns, text: str):\r\n\r\n        # Build media list for 1 or 2 images\r\n        media_list = [\r\n            {\r\n                \"status\": \"READY\",\r\n                \"description\": {\"text\": text},\r\n                \"media\": asset,\r\n                \"title\": {\"text\": \"Uploaded Image\"},\r\n            }\r\n            for asset in asset_urns\r\n        ]\r\n\r\n        url = \"https://api.linkedin.com/v2/ugcPosts\"\r\n\r\n        payload = {\r\n            \"author\": author,\r\n            \"lifecycleState\": \"PUBLISHED\",\r\n            \"specificContent\": {\r\n                \"com.linkedin.ugc.ShareContent\": {\r\n                    \"shareCommentary\": {\"text\": text},\r\n                    \"shareMediaCategory\": \"IMAGE\",\r\n                    \"media\": media_list,\r\n                }\r\n            },\r\n            \"visibility\": {\"com.linkedin.ugc.MemberNetworkVisibility\": \"PUBLIC\"},\r\n        }\r\n\r\n        headers = {\r\n            \"Authorization\": f\"Bearer {token}\",\r\n            \"Content-Type\": \"application/json\",\r\n            \"X-Restli-Protocol-Version\": \"2.0.0\",\r\n        }\r\n\r\n        async with httpx.AsyncClient(timeout=40) as client:\r\n            res = await client.post(url, json=payload, headers=headers)\r\n\r\n        return res.json()\r\n\r\n    # ----------- MAIN OUTPUT METHOD -----------\r\n    async def post_to_linkedin(self) -> Data:\r\n\r\n        # Prepare URLs\r\n        urls = []\r\n        if self.image_url_1:\r\n            urls.append(self.convert_drive_url(self.image_url_1))\r\n        if self.image_url_2:\r\n            urls.append(self.convert_drive_url(self.image_url_2))\r\n\r\n        text = self.caption_text\r\n        token = self.access_token\r\n        author = self.person_urn.strip()\r\n\r\n        if not author.startswith(\"urn:li:person:\"):\r\n            return Data(value={\"error\": \"Invalid Person URN. Must start with urn:li:person:\"})\r\n\r\n        if len(urls) == 0:\r\n            return Data(value={\"error\": \"No image URLs provided.\"})\r\n\r\n        asset_urns = []\r\n        errors = []\r\n\r\n        # ----- Loop through URLs and upload each image -----\r\n        for url in urls:\r\n\r\n            # Step 1 — download image\r\n            img_bytes = await self._download_image(url)\r\n            if not img_bytes:\r\n                errors.append({\"url\": url, \"error\": \"Failed to download\"})\r\n                continue\r\n\r\n            # Step 2 — register upload\r\n            reg = await self._register_upload(token, author)\r\n            if not reg:\r\n                errors.append({\"url\": url, \"error\": \"Failed to register upload\"})\r\n                continue\r\n\r\n            upload_url = reg[\"value\"][\"uploadMechanism\"][\"com.linkedin.digitalmedia.uploading.MediaUploadHttpRequest\"][\"uploadUrl\"]\r\n            asset_urn = reg[\"value\"][\"asset\"]\r\n\r\n            # Step 3 — upload image\r\n            ok = await self._upload_image(upload_url, img_bytes)\r\n            if not ok:\r\n                errors.append({\"url\": url, \"error\": \"Failed to upload image\"})\r\n                continue\r\n\r\n            asset_urns.append(asset_urn)\r\n\r\n        if len(asset_urns) == 0:\r\n            return Data(value={\"error\": \"All image uploads failed.\", \"details\": errors})\r\n\r\n        # Step 4 — Create final post with 1 or 2 images\r\n        post_result = await self._create_post(token, author, asset_urns, text)\r\n\r\n        result = Data(value={\r\n            \"uploaded_asset_urns\": asset_urns,\r\n            \"post_response\": post_result,\r\n            \"errors\": errors\r\n        })\r\n\r\n        self.status = result\r\n        return result\r\n"
+              },
+              "image_url_1": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 1",
+                "dynamic": false,
+                "info": "Paste public image URL 1 (Google Drive links supported).",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_1",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "image_url_2": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 2 (Optional)",
+                "dynamic": false,
+                "info": "Paste public image URL 2 (optional).",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_2",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "person_urn": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Person URN",
+                "dynamic": false,
+                "info": "Format: urn:li:person:XXXX",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "person_urn",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "LinkedInPostComponent"
+        },
+        "dragging": false,
+        "id": "LinkedInPostComponent-BeF6l",
+        "measured": {
+          "height": 550,
+          "width": 320
+        },
+        "position": {
+          "x": 32.024409183760696,
+          "y": -124.38929668089281
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "InstagramPostComponent-2XXEQ",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Posts one or two images to Instagram. Uses carousel mode when both URLs are provided. Supports Google Drive URLs.",
+            "display_name": "Instagram Multi-Image Poster",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "image_url_1",
+              "image_url_2",
+              "caption_text",
+              "access_token",
+              "ig_user_id"
+            ],
+            "frozen": false,
+            "icon": "instagram",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Post Result",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "post_to_instagram",
+                "name": "output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "access_token": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Instagram Access Token",
+                "dynamic": false,
+                "info": "Long-lived Instagram access token.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "access_token",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "caption_text": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Caption",
+                "dynamic": false,
+                "info": "Caption text for the post.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "caption_text",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": "Ditch the burnout, ignite the results. 🔥 Manual workloads are the silent killer of productivity. Firebot automates the repetitive tasks, freeing your team to focus on the strategic work that drives real growth. More time, sharper focus, better results. Discover the power of smart automation at the link in our bio. #WorkSmarter #Automation #ProductivityBoost #BusinessEfficiency #Teamwork #Firebot"
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import re\r\nimport asyncio\r\nimport httpx\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass InstagramPostComponent(Component):\r\n    display_name = \"Instagram Multi-Image Poster\"\r\n    description = \"Posts one or two images to Instagram. Uses carousel mode when both URLs are provided. Supports Google Drive URLs.\"\r\n    icon = \"instagram\"\r\n    name = \"InstagramPostComponent\"\r\n\r\n    # ----------- Inputs -----------\r\n    inputs = [\r\n        MessageTextInput(\r\n            name=\"image_url_1\",\r\n            display_name=\"Image URL 1\",\r\n            info=\"Paste a public image URL.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"image_url_2\",\r\n            display_name=\"Image URL 2 (Optional)\",\r\n            info=\"Optional second image URL.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"caption_text\",\r\n            display_name=\"Caption\",\r\n            info=\"Caption text for the post.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"access_token\",\r\n            display_name=\"Instagram Access Token\",\r\n            info=\"Long-lived Instagram access token.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"ig_user_id\",\r\n            display_name=\"Instagram User ID\",\r\n            info=\"Numeric IG Business user ID.\",\r\n            tool_mode=True,\r\n        ),\r\n    ]\r\n\r\n    outputs = [\r\n        Output(display_name=\"Post Result\", name=\"output\", method=\"post_to_instagram\"),\r\n    ]\r\n\r\n    # ----------- Convert Google Drive URL -----------\r\n    def convert_drive_url(self, url: str) -> str:\r\n        pattern = r\"https://drive\\.google\\.com/file/d/([^/]+)/\"\r\n        match = re.search(pattern, url)\r\n        if match:\r\n            file_id = match.group(1)\r\n            return f\"https://drive.google.com/uc?export=download&id={file_id}\"\r\n        return url\r\n\r\n    # ----------- Create Media Object (Single or Carousel Item) -----------\r\n    async def _create_media_object(self, client, ig_user: str, token: str, url: str, is_carousel_item=False):\r\n        endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media\"\r\n        payload = {\r\n            \"image_url\": url,\r\n            \"access_token\": token,\r\n        }\r\n        if is_carousel_item:\r\n            payload[\"is_carousel_item\"] = \"true\"\r\n\r\n        res = await client.post(endpoint, data=payload)\r\n        if res.is_error:\r\n            return None, res.text\r\n        return res.json().get(\"id\"), None\r\n\r\n    # ----------- Check Media Processing Status -----------\r\n    async def _check_media_status(self, client, creation_id: str, token: str):\r\n        status_url = f\"https://graph.facebook.com/v19.0/{creation_id}\"\r\n        for _ in range(15):\r\n            res = await client.get(status_url, params={\"access_token\": token, \"fields\": \"status_code\"})\r\n            data = res.json()\r\n            if data.get(\"status_code\") == \"FINISHED\":\r\n                return True\r\n            await asyncio.sleep(2)\r\n        return False\r\n\r\n    # ----------- Main Publish Logic -----------\r\n    async def post_to_instagram(self) -> Data:\r\n        urls = []\r\n        if self.image_url_1:\r\n            urls.append(self.convert_drive_url(self.image_url_1))\r\n        if self.image_url_2:\r\n            urls.append(self.convert_drive_url(self.image_url_2))\r\n\r\n        if not urls:\r\n            return Data(value={\"error\": \"No image URLs provided.\"})\r\n\r\n        caption = self.caption_text\r\n        token = self.access_token\r\n        ig_user = self.ig_user_id\r\n\r\n        async with httpx.AsyncClient(timeout=40) as client:\r\n\r\n            # ===== CASE 1: Single Image =====\r\n            if len(urls) == 1:\r\n                media_endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media\"\r\n                payload_media = {\r\n                    \"image_url\": urls[0],\r\n                    \"caption\": caption,\r\n                    \"access_token\": token,\r\n                }\r\n\r\n                media_res = await client.post(media_endpoint, data=payload_media)\r\n                if media_res.is_error:\r\n                    return Data(value={\"error\": media_res.text})\r\n\r\n                creation_id = media_res.json().get(\"id\")\r\n                publish_endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media_publish\"\r\n\r\n                publish_res = await client.post(publish_endpoint, data={\r\n                    \"creation_id\": creation_id,\r\n                    \"access_token\": token,\r\n                })\r\n\r\n                return Data(value={\r\n                    \"type\": \"single\",\r\n                    \"image_used\": urls[0],\r\n                    \"creation_id\": creation_id,\r\n                    \"publish_result\": publish_res.json(),\r\n                })\r\n\r\n            # ===== CASE 2: Carousel (Two Images) =====\r\n            media_ids = []\r\n            errors = []\r\n\r\n            # Upload each image\r\n            for url in urls:\r\n                media_id, err = await self._create_media_object(client, ig_user, token, url, is_carousel_item=True)\r\n                if err:\r\n                    errors.append({\"url\": url, \"error\": err})\r\n                else:\r\n                    media_ids.append(media_id)\r\n\r\n            if not media_ids:\r\n                return Data(value={\"error\": \"No images could be uploaded\", \"details\": errors})\r\n\r\n            # Create carousel\r\n            carousel_endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media\"\r\n            payload_carousel = {\r\n                \"caption\": caption,\r\n                \"media_type\": \"CAROUSEL\",\r\n                \"children\": \",\".join(media_ids),\r\n                \"access_token\": token,\r\n            }\r\n\r\n            carousel_res = await client.post(carousel_endpoint, data=payload_carousel)\r\n            if carousel_res.is_error:\r\n                return Data(value={\"error\": \"Carousel creation failed\", \"details\": carousel_res.text})\r\n\r\n            container_id = carousel_res.json().get(\"id\")\r\n            publish_endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media_publish\"\r\n\r\n            publish_res = await client.post(publish_endpoint, data={\r\n                \"creation_id\": container_id,\r\n                \"access_token\": token,\r\n            })\r\n\r\n            return Data(value={\r\n                \"type\": \"carousel\",\r\n                \"uploaded_media_ids\": media_ids,\r\n                \"carousel_container_id\": container_id,\r\n                \"publish_result\": publish_res.json(),\r\n                \"errors\": errors,\r\n            })\r\n# --- Full Enhanced Version (Option B) Below ---\r\nimport re\r\nimport asyncio\r\nimport httpx\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass InstagramPostComponent(Component):\r\n    display_name = \"Instagram Multi-Image Poster\"\r\n    description = (\r\n        \"Posts one or multiple images to Instagram. If more than one image is provided,\"\r\n        \" it uploads a carousel. Supports Google Drive public URLs. Includes upload status checks.\"\r\n    )\r\n    icon = \"instagram\"\r\n    name = \"InstagramPostComponent\"\r\n\r\n    # ---------------------- Inputs ----------------------\r\n    inputs = [\r\n        MessageTextInput(\r\n            name=\"image_urls\",\r\n            display_name=\"Image URLs (comma-separated)\",\r\n            info=\"Enter 1 or more image URLs, separated by commas.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"caption_text\",\r\n            display_name=\"Caption\",\r\n            info=\"Caption text for the post.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"access_token\",\r\n            display_name=\"Instagram Access Token\",\r\n            info=\"Long‑lived Instagram token.\",\r\n            tool_mode=True,\r\n        ),\r\n        MessageTextInput(\r\n            name=\"ig_user_id\",\r\n            display_name=\"Instagram User ID\",\r\n            info=\"Numeric IG user ID.\",\r\n            tool_mode=True,\r\n        ),\r\n    ]\r\n\r\n    outputs = [Output(display_name=\"Post Result\", name=\"output\", method=\"post_to_instagram\")]\r\n\r\n    # ---------------------- Convert Google Drive URL ----------------------\r\n    def convert_drive_url(self, url: str):\r\n        pattern = r\"https://drive\\.google\\.com/file/d/([^/]+)/\"\r\n        match = re.search(pattern, url)\r\n        if match:\r\n            file_id = match.group(1)\r\n            return f\"https://drive.google.com/uc?export=download&id={file_id}\"\r\n        return url\r\n\r\n    # ---------------------- Upload Media Object ----------------------\r\n    async def _upload_media(self, client, ig_user, token, url, is_carousel_item=False):\r\n        endpoint = f\"https://graph.facebook.com/v19.0/{ig_user}/media\"\r\n        payload = {\"image_url\": url, \"access_token\": token}\r\n\r\n        if is_carousel_item:\r\n            payload[\"is_carousel_item\"] = \"true\"\r\n\r\n        res = await client.post(endpoint, data=payload)\r\n        if res.is_error:\r\n            return None, res.text\r\n        return res.json().get(\"id\"), None\r\n\r\n    # ---------------------- Check media status before publish ----------------------\r\n    async def _check_media_status(self, client, creation_id, token):\r\n        status_url = f\"https://graph.facebook.com/v19.0/{creation_id}\"\r\n        for _ in range(15):\r\n            res = await client.get(status_url, params={\"access_token\": token, \"fields\": \"status_code\"})\r\n            data = res.json()\r\n            if data.get(\"status_code\") == \"FINISHED\":\r\n                return True\r\n            await asyncio.sleep(2)\r\n        return False\r\n\r\n    # ---------------------- Main Logic ----------------------\r\n    async def post_to_instagram(self) -> Data:\r\n        token = self.access_token\r\n        ig_user = self.ig_user_id\r\n        caption = self.caption_text\r\n\r\n        if not self.image_urls:\r\n            return Data(value={\"error\": \"No image URLs provided\"})\r\n\r\n        urls = [self.convert_drive_url(u.strip()) for u in self.image_urls.split(\",\") if u.strip()]\r\n\r\n        if len(urls) == 0:\r\n            return Data(value={\"error\": \"No valid URLs extracted from input.\"})\r\n\r\n        async with httpx.AsyncClient(timeout=60) as client:\r\n            # ---------------------- Single Image Post ----------------------\r\n            if len(urls) == 1:\r\n                media_url = f\"https://graph.facebook.com/v19.0/{ig_user}/media\"\r\n                media_res = await client.post(media_url, data={\r\n                    \"image_url\": urls[0],\r\n                    \"caption\": caption,\r\n                    \"access_token\": token,\r\n                })\r\n\r\n                if media_res.is_error:\r\n                    return Data(value={\"error\": media_res.text})\r\n\r\n                creation_id = media_res.json().get(\"id\")\r\n                await self._check_media_status(client, creation_id, token)\r\n\r\n                publish_url = f\"https://graph.facebook.com/v19.0/{ig_user}/media_publish\"\r\n                publish_res = await client.post(publish_url, data={\r\n                    \"creation_id\": creation_id,\r\n                    \"access_token\": token,\r\n                })\r\n\r\n                return Data(value={\r\n                    \"type\": \"single\",\r\n                    \"image_used\": urls[0],\r\n                    \"creation_id\": creation_id,\r\n                    \"publish_response\": publish_res.json(),\r\n                })\r\n\r\n            # ---------------------- Carousel Upload ----------------------\r\n            media_ids = []\r\n            errors = []\r\n\r\n            for url in urls:\r\n                media_id, err = await self._upload_media(client, ig_user, token, url, is_carousel_item=True)\r\n                if err:\r\n                    errors.append({\"url\": url, \"error\": err})\r\n                else:\r\n                    media_ids.append(media_id)\r\n\r\n            if len(media_ids) == 0:\r\n                return Data(value={\"error\": \"All media uploads failed\", \"details\": errors})\r\n\r\n            # Create carousel container\r\n            carousel_res = await client.post(\r\n                f\"https://graph.facebook.com/v19.0/{ig_user}/media\",\r\n                data={\r\n                    \"media_type\": \"CAROUSEL\",\r\n                    \"children\": \",\".join(media_ids),\r\n                    \"caption\": caption,\r\n                    \"access_token\": token,\r\n                },\r\n            )\r\n\r\n            if carousel_res.is_error:\r\n                return Data(value={\"error\": \"Carousel creation failed\", \"details\": carousel_res.text})\r\n\r\n            container_id = carousel_res.json().get(\"id\")\r\n            await self._check_media_status(client, container_id, token)\r\n\r\n            # Publish carousel\r\n            publish_res = await client.post(\r\n                f\"https://graph.facebook.com/v19.0/{ig_user}/media_publish\",\r\n                data={\"creation_id\": container_id, \"access_token\": token},\r\n            )\r\n\r\n            return Data(value={\r\n                \"type\": \"carousel\",\r\n                \"uploaded_media_ids\": media_ids,\r\n                \"carousel_container_id\": container_id,\r\n                \"publish_response\": publish_res.json(),\r\n                \"errors\": errors,\r\n            })\r\n\r\n"
+              },
+              "ig_user_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Instagram User ID",
+                "dynamic": false,
+                "info": "Numeric IG Business user ID.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "ig_user_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "image_url_1": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 1",
+                "dynamic": false,
+                "info": "Paste a public image URL.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_1",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "image_url_2": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Image URL 2 (Optional)",
+                "dynamic": false,
+                "info": "Optional second image URL.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "image_url_2",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "InstagramPostComponent"
+        },
+        "dragging": false,
+        "id": "InstagramPostComponent-2XXEQ",
+        "measured": {
+          "height": 566,
+          "width": 320
+        },
+        "position": {
+          "x": -279.6822144666013,
+          "y": 448.04851694886884
+        },
+        "selected": true,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "StoreMessage-e2CnE",
+          "node": {
+            "base_classes": [
+              "Message"
+            ],
+            "beta": false,
+            "category": "helpers",
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Stores a chat message or text into Langflow tables or an external memory.",
+            "display_name": "Message Store",
+            "documentation": "",
+            "edited": false,
+            "field_order": [
+              "message",
+              "memory",
+              "sender",
+              "sender_name",
+              "session_id"
+            ],
+            "frozen": false,
+            "icon": "message-square-text",
+            "key": "StoreMessage",
+            "legacy": true,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Stored Messages",
+                "group_outputs": false,
+                "hidden": true,
+                "method": "store_message",
+                "name": "stored_messages",
+                "selected": "Message",
+                "tool_mode": true,
+                "types": [
+                  "Message"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "replacement": [
+              "helpers.Memory"
+            ],
+            "score": 0.00439013086099939,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.custom.custom_component.component import Component\nfrom langflow.inputs.inputs import (\n    HandleInput,\n    MessageTextInput,\n)\nfrom langflow.memory import aget_messages, astore_message\nfrom langflow.schema.message import Message\nfrom langflow.template.field.base import Output\nfrom langflow.utils.constants import MESSAGE_SENDER_AI, MESSAGE_SENDER_NAME_AI\n\n\nclass MessageStoreComponent(Component):\n    display_name = \"Message Store\"\n    description = \"Stores a chat message or text into Langflow tables or an external memory.\"\n    icon = \"message-square-text\"\n    name = \"StoreMessage\"\n    legacy = True\n    replacement = [\"helpers.Memory\"]\n\n    inputs = [\n        MessageTextInput(\n            name=\"message\", display_name=\"Message\", info=\"The chat message to be stored.\", required=True, tool_mode=True\n        ),\n        HandleInput(\n            name=\"memory\",\n            display_name=\"External Memory\",\n            input_types=[\"Memory\"],\n            info=\"The external memory to store the message. If empty, it will use the Langflow tables.\",\n        ),\n        MessageTextInput(\n            name=\"sender\",\n            display_name=\"Sender\",\n            info=\"The sender of the message. Might be Machine or User. \"\n            \"If empty, the current sender parameter will be used.\",\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"sender_name\",\n            display_name=\"Sender Name\",\n            info=\"The name of the sender. Might be AI or User. If empty, the current sender parameter will be used.\",\n            advanced=True,\n        ),\n        MessageTextInput(\n            name=\"session_id\",\n            display_name=\"Session ID\",\n            info=\"The session ID of the chat. If empty, the current session ID parameter will be used.\",\n            value=\"\",\n            advanced=True,\n        ),\n    ]\n\n    outputs = [\n        Output(display_name=\"Stored Messages\", name=\"stored_messages\", method=\"store_message\", hidden=True),\n    ]\n\n    async def store_message(self) -> Message:\n        message = Message(text=self.message) if isinstance(self.message, str) else self.message\n\n        message.session_id = self.session_id or message.session_id\n        message.sender = self.sender or message.sender or MESSAGE_SENDER_AI\n        message.sender_name = self.sender_name or message.sender_name or MESSAGE_SENDER_NAME_AI\n\n        stored_messages: list[Message] = []\n\n        if self.memory:\n            self.memory.session_id = message.session_id\n            lc_message = message.to_lc_message()\n            await self.memory.aadd_messages([lc_message])\n\n            stored_messages = await self.memory.aget_messages() or []\n\n            stored_messages = [Message.from_lc_message(m) for m in stored_messages] if stored_messages else []\n\n            if message.sender:\n                stored_messages = [m for m in stored_messages if m.sender == message.sender]\n        else:\n            await astore_message(message, flow_id=self.graph.flow_id)\n            stored_messages = (\n                await aget_messages(\n                    session_id=message.session_id, sender_name=message.sender_name, sender=message.sender\n                )\n                or []\n            )\n\n        if not stored_messages:\n            msg = \"No messages were stored. Please ensure that the session ID and sender are properly set.\"\n            raise ValueError(msg)\n\n        stored_message = stored_messages[0]\n        self.status = stored_message\n        return stored_message\n"
+              },
+              "memory": {
+                "_input_type": "HandleInput",
+                "advanced": false,
+                "display_name": "External Memory",
+                "dynamic": false,
+                "info": "The external memory to store the message. If empty, it will use the Langflow tables.",
+                "input_types": [
+                  "Memory"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "memory",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              },
+              "message": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Message",
+                "dynamic": false,
+                "info": "The chat message to be stored.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "message",
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "tool_mode": true,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "sender": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Sender",
+                "dynamic": false,
+                "info": "The sender of the message. Might be Machine or User. If empty, the current sender parameter will be used.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "sender",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "sender_name": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Sender Name",
+                "dynamic": false,
+                "info": "The name of the sender. Might be AI or User. If empty, the current sender parameter will be used.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "sender_name",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "session_id": {
+                "_input_type": "MessageTextInput",
+                "advanced": true,
+                "display_name": "Session ID",
+                "dynamic": false,
+                "info": "The session ID of the chat. If empty, the current session ID parameter will be used.",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "session_id",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "StoreMessage"
+        },
+        "dragging": false,
+        "id": "StoreMessage-e2CnE",
+        "measured": {
+          "height": 354,
+          "width": 320
+        },
+        "position": {
+          "x": -838.0440053716153,
+          "y": 272.1188966391279
+        },
+        "selected": false,
+        "type": "genericNode"
+      }
+    ],
+    "viewport": {
+      "x": 760.4800864578417,
+      "y": 108.38419940346017,
+      "zoom": 0.46496874174872477
+    }
+  },
+  "description": "Generate, Innovate, Communicate.",
+  "endpoint_name": null,
+  "id": "c7466657-3a41-4897-87a3-3616ac2fb0ed",
+  "is_component": false,
+  "last_tested_version": "1.6.7",
+  "name": "Social Media Auto Poster (1) (1)",
+  "tags": []
+}

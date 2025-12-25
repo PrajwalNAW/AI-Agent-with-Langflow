@@ -1,0 +1,1234 @@
+{
+  "data": {
+    "edges": [
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "AdvancedEmailGenerator",
+            "id": "CustomComponent-KpIGR",
+            "name": "email_output",
+            "output_types": [
+              "Data"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "email_data",
+            "id": "CustomComponent-cxPAP",
+            "inputTypes": [
+              "Data"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "xy-edge__CustomComponent-KpIGR{œdataTypeœ:œAdvancedEmailGeneratorœ,œidœ:œCustomComponent-KpIGRœ,œnameœ:œemail_outputœ,œoutput_typesœ:[œDataœ]}-CustomComponent-cxPAP{œfieldNameœ:œemail_dataœ,œidœ:œCustomComponent-cxPAPœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "CustomComponent-KpIGR",
+        "sourceHandle": "{œdataTypeœ:œAdvancedEmailGeneratorœ,œidœ:œCustomComponent-KpIGRœ,œnameœ:œemail_outputœ,œoutput_typesœ:[œDataœ]}",
+        "target": "CustomComponent-cxPAP",
+        "targetHandle": "{œfieldNameœ:œemail_dataœ,œidœ:œCustomComponent-cxPAPœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "SMTPEmailSender",
+            "id": "CustomComponent-cxPAP",
+            "name": "send_result",
+            "output_types": [
+              "Data"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "smtp_result",
+            "id": "CustomComponent-enm48",
+            "inputTypes": [
+              "Data"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "xy-edge__CustomComponent-cxPAP{œdataTypeœ:œSMTPEmailSenderœ,œidœ:œCustomComponent-cxPAPœ,œnameœ:œsend_resultœ,œoutput_typesœ:[œDataœ]}-CustomComponent-enm48{œfieldNameœ:œsmtp_resultœ,œidœ:œCustomComponent-enm48œ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "CustomComponent-cxPAP",
+        "sourceHandle": "{œdataTypeœ:œSMTPEmailSenderœ,œidœ:œCustomComponent-cxPAPœ,œnameœ:œsend_resultœ,œoutput_typesœ:[œDataœ]}",
+        "target": "CustomComponent-enm48",
+        "targetHandle": "{œfieldNameœ:œsmtp_resultœ,œidœ:œCustomComponent-enm48œ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "FileProcessor",
+            "id": "CustomComponent-5W81W",
+            "name": "output",
+            "output_types": [
+              "Data"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "data_list",
+            "id": "DataToDataFrame-K7r2B",
+            "inputTypes": [
+              "Data"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "xy-edge__CustomComponent-5W81W{œdataTypeœ:œFileProcessorœ,œidœ:œCustomComponent-5W81Wœ,œnameœ:œoutputœ,œoutput_typesœ:[œDataœ]}-DataToDataFrame-K7r2B{œfieldNameœ:œdata_listœ,œidœ:œDataToDataFrame-K7r2Bœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "CustomComponent-5W81W",
+        "sourceHandle": "{œdataTypeœ:œFileProcessorœ,œidœ:œCustomComponent-5W81Wœ,œnameœ:œoutputœ,œoutput_typesœ:[œDataœ]}",
+        "target": "DataToDataFrame-K7r2B",
+        "targetHandle": "{œfieldNameœ:œdata_listœ,œidœ:œDataToDataFrame-K7r2Bœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "DataToDataFrame",
+            "id": "DataToDataFrame-K7r2B",
+            "name": "dataframe",
+            "output_types": [
+              "DataFrame"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "data",
+            "id": "LoopComponent-7PRvV",
+            "inputTypes": [
+              "DataFrame"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "xy-edge__DataToDataFrame-K7r2B{œdataTypeœ:œDataToDataFrameœ,œidœ:œDataToDataFrame-K7r2Bœ,œnameœ:œdataframeœ,œoutput_typesœ:[œDataFrameœ]}-LoopComponent-7PRvV{œfieldNameœ:œdataœ,œidœ:œLoopComponent-7PRvVœ,œinputTypesœ:[œDataFrameœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "DataToDataFrame-K7r2B",
+        "sourceHandle": "{œdataTypeœ:œDataToDataFrameœ,œidœ:œDataToDataFrame-K7r2Bœ,œnameœ:œdataframeœ,œoutput_typesœ:[œDataFrameœ]}",
+        "target": "LoopComponent-7PRvV",
+        "targetHandle": "{œfieldNameœ:œdataœ,œidœ:œLoopComponent-7PRvVœ,œinputTypesœ:[œDataFrameœ],œtypeœ:œotherœ}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "EmailStatusRouter",
+            "id": "CustomComponent-enm48",
+            "name": "sent_output",
+            "output_types": [
+              "Data"
+            ]
+          },
+          "targetHandle": {
+            "dataType": "LoopComponent",
+            "id": "LoopComponent-7PRvV",
+            "name": "item",
+            "output_types": [
+              "Data"
+            ]
+          }
+        },
+        "id": "xy-edge__CustomComponent-enm48{œdataTypeœ:œEmailStatusRouterœ,œidœ:œCustomComponent-enm48œ,œnameœ:œsent_outputœ,œoutput_typesœ:[œDataœ]}-LoopComponent-7PRvV{œdataTypeœ:œLoopComponentœ,œidœ:œLoopComponent-7PRvVœ,œnameœ:œitemœ,œoutput_typesœ:[œDataœ]}",
+        "selected": false,
+        "source": "CustomComponent-enm48",
+        "sourceHandle": "{œdataTypeœ:œEmailStatusRouterœ,œidœ:œCustomComponent-enm48œ,œnameœ:œsent_outputœ,œoutput_typesœ:[œDataœ]}",
+        "target": "LoopComponent-7PRvV",
+        "targetHandle": "{œdataTypeœ:œLoopComponentœ,œidœ:œLoopComponent-7PRvVœ,œnameœ:œitemœ,œoutput_typesœ:[œDataœ]}"
+      },
+      {
+        "animated": false,
+        "className": "",
+        "data": {
+          "sourceHandle": {
+            "dataType": "LoopComponent",
+            "id": "LoopComponent-7PRvV",
+            "name": "item",
+            "output_types": [
+              "Data"
+            ]
+          },
+          "targetHandle": {
+            "fieldName": "input_data",
+            "id": "CustomComponent-KpIGR",
+            "inputTypes": [
+              "Data"
+            ],
+            "type": "other"
+          }
+        },
+        "id": "xy-edge__LoopComponent-7PRvV{œdataTypeœ:œLoopComponentœ,œidœ:œLoopComponent-7PRvVœ,œnameœ:œitemœ,œoutput_typesœ:[œDataœ]}-CustomComponent-KpIGR{œfieldNameœ:œinput_dataœ,œidœ:œCustomComponent-KpIGRœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}",
+        "selected": false,
+        "source": "LoopComponent-7PRvV",
+        "sourceHandle": "{œdataTypeœ:œLoopComponentœ,œidœ:œLoopComponent-7PRvVœ,œnameœ:œitemœ,œoutput_typesœ:[œDataœ]}",
+        "target": "CustomComponent-KpIGR",
+        "targetHandle": "{œfieldNameœ:œinput_dataœ,œidœ:œCustomComponent-KpIGRœ,œinputTypesœ:[œDataœ],œtypeœ:œotherœ}"
+      }
+    ],
+    "nodes": [
+      {
+        "data": {
+          "id": "CustomComponent-cxPAP",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Sends HTML + text emails with ANY file attachment (PDF, DOCX, XLSX, ZIP, images, etc.).",
+            "display_name": "SMTP Email Sender (Any Attachment)",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "email_data",
+              "smtp_host",
+              "smtp_port",
+              "smtp_username",
+              "smtp_password",
+              "from_name",
+              "from_email",
+              "attachment_file"
+            ],
+            "frozen": false,
+            "icon": "send",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Send Result",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "build_output",
+                "name": "send_result",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "attachment_file": {
+                "_input_type": "FileInput",
+                "advanced": false,
+                "display_name": "Attachment File",
+                "dynamic": false,
+                "fileTypes": [
+                  "pdf",
+                  "doc",
+                  "docx",
+                  "xls",
+                  "xlsx",
+                  "csv",
+                  "jpg",
+                  "jpeg",
+                  "png",
+                  "gif",
+                  "txt",
+                  "json",
+                  "zip",
+                  "rar",
+                  "ppt",
+                  "pptx",
+                  "mp3",
+                  "mp4",
+                  "wav",
+                  "ogg",
+                  "html",
+                  "xml",
+                  "svg",
+                  "ico",
+                  "exe",
+                  "dmg",
+                  "apk",
+                  "iso"
+                ],
+                "file_path": "",
+                "info": "Attach any file: PDF, XLSX, DOCX, ZIP, PNG, JPG, TXT, etc.",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "attachment_file",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "temp_file": false,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "file",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import smtplib\r\nimport os\r\nfrom email.mime.multipart import MIMEMultipart\r\nfrom email.mime.text import MIMEText\r\nfrom email.mime.base import MIMEBase\r\nfrom email import encoders\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import DataInput, FileInput, MessageTextInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass SMTPEmailSender(Component):\r\n    display_name = \"SMTP Email Sender (Any Attachment)\"\r\n    description = \"Sends HTML + text emails with ANY file attachment (PDF, DOCX, XLSX, ZIP, images, etc.).\"\r\n    icon = \"send\"\r\n    name = \"SMTPEmailSender\"\r\n\r\n    inputs = [\r\n        DataInput(\r\n            name=\"email_data\",\r\n            display_name=\"Email Data\",\r\n            info=\"Connect Email Generator output here.\"\r\n        ),\r\n\r\n        # SMTP CONFIG\r\n        MessageTextInput(name=\"smtp_host\", display_name=\"SMTP Host\", value=\"smtp.zoho.com\"),\r\n        MessageTextInput(name=\"smtp_port\", display_name=\"SMTP Port\", value=\"587\"),\r\n        MessageTextInput(name=\"smtp_username\", display_name=\"SMTP Username\"),\r\n        MessageTextInput(name=\"smtp_password\", display_name=\"SMTP Password / App Password\"),\r\n        MessageTextInput(name=\"from_name\", display_name=\"From Name\", value=\"Marketing Team\"),\r\n        MessageTextInput(name=\"from_email\", display_name=\"From Email\"),\r\n\r\n        # ANY FILE SUPPORTED\r\n        FileInput(\r\n            name=\"attachment_file\",\r\n            display_name=\"Attachment File\",\r\n            info=\"Attach any file: PDF, XLSX, DOCX, ZIP, PNG, JPG, TXT, etc.\",\r\n            file_types=[\r\n                \"pdf\", \"doc\", \"docx\",\r\n                \"xls\", \"xlsx\", \"csv\",\r\n                \"jpg\", \"jpeg\", \"png\", \"gif\",\r\n                \"txt\", \"json\", \"zip\", \"rar\",\r\n                \"ppt\", \"pptx\",\r\n                \"mp3\", \"mp4\",\r\n                \"wav\", \"ogg\",\r\n                \"html\", \"xml\",\r\n                \"svg\", \"ico\",\r\n                \"exe\", \"dmg\",\r\n                \"apk\", \"iso\"\r\n            ],\r\n            required=False\r\n        ),\r\n    ]\r\n\r\n    outputs = [\r\n        Output(display_name=\"Send Result\", name=\"send_result\", method=\"build_output\"),\r\n    ]\r\n\r\n    def build_output(self) -> Data:\r\n        # Extract email data (dict)\r\n        data = self.email_data.value if hasattr(self.email_data, \"value\") else self.email_data\r\n\r\n        to_email = data.get(\"recipient\")\r\n        subject = data.get(\"subject\")\r\n        html_body = data.get(\"html\", \"\")\r\n        text_body = data.get(\"text\", \"\")\r\n        row_data = data.get(\"row\")\r\n\r\n        # Build base email\r\n        msg = MIMEMultipart()\r\n        msg[\"From\"] = f\"{self.from_name} <{self.from_email}>\"\r\n        msg[\"To\"] = to_email\r\n        msg[\"Subject\"] = subject\r\n\r\n        # Add text + HTML bodies\r\n        msg.attach(MIMEText(text_body, \"plain\"))\r\n        msg.attach(MIMEText(html_body, \"html\"))\r\n\r\n        # ------------------------------------------------------\r\n        # SINGLE ATTACHMENT HANDLING (ANY FILE TYPE ALLOWED)\r\n        # ------------------------------------------------------\r\n        if self.attachment_file:\r\n            try:\r\n                file_path = self.attachment_file\r\n                filename = os.path.basename(file_path)\r\n\r\n                with open(file_path, \"rb\") as f:\r\n                    attachment = MIMEBase(\"application\", \"octet-stream\")\r\n                    attachment.set_payload(f.read())\r\n\r\n                encoders.encode_base64(attachment)\r\n                attachment.add_header(\r\n                    \"Content-Disposition\",\r\n                    f'attachment; filename=\"{filename}\"'\r\n                )\r\n\r\n                msg.attach(attachment)\r\n\r\n            except Exception as e:\r\n                result = {\r\n                    \"status\": \"failed\",\r\n                    \"error\": f\"Attachment error: {str(e)}\",\r\n                    \"to\": to_email,\r\n                    \"row\": row_data\r\n                }\r\n                return Data(value=result)\r\n\r\n        # ------------------------------------------------------\r\n        # SEND EMAIL OVER SMTP\r\n        # ------------------------------------------------------\r\n        try:\r\n            server = smtplib.SMTP(self.smtp_host, int(self.smtp_port))\r\n            server.starttls()\r\n            server.login(self.smtp_username, self.smtp_password)\r\n            server.sendmail(self.from_email, to_email, msg.as_string())\r\n            server.quit()\r\n\r\n            result = {\r\n                \"status\": \"sent\",\r\n                \"to\": to_email,\r\n                \"subject\": subject,\r\n                \"row\": row_data,\r\n                \"attached\": self.attachment_file\r\n            }\r\n\r\n        except Exception as e:\r\n            result = {\r\n                \"status\": \"failed\",\r\n                \"to\": to_email,\r\n                \"error\": str(e),\r\n                \"row\": row_data\r\n            }\r\n\r\n        # RETURN SINGLE DICT — REQUIRED FOR LOOPING\r\n        return Data(value=result)\r\n"
+              },
+              "email_data": {
+                "_input_type": "DataInput",
+                "advanced": false,
+                "display_name": "Email Data",
+                "dynamic": false,
+                "info": "Connect Email Generator output here.",
+                "input_types": [
+                  "Data"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "email_data",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              },
+              "from_email": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "From Email",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "from_email",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "from_name": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "From Name",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "from_name",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "smtp_host": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "SMTP Host",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "smtp_host",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "smtp_password": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "SMTP Password / App Password",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "smtp_password",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "smtp_port": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "SMTP Port",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "smtp_port",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "smtp_username": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "SMTP Username",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "smtp_username",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "SMTPEmailSender"
+        },
+        "dragging": false,
+        "id": "CustomComponent-cxPAP",
+        "measured": {
+          "height": 771,
+          "width": 320
+        },
+        "position": {
+          "x": 428.6775082987689,
+          "y": -31.275730024319206
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "CustomComponent-KpIGR",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Generate emails using Gemini OR write manually. No inline images.",
+            "display_name": "Advanced Email Generator (AI + Manual)",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "input_data",
+              "use_gemini",
+              "company_name",
+              "tone",
+              "offer",
+              "ai_subject",
+              "manual_subject",
+              "manual_html",
+              "manual_text"
+            ],
+            "frozen": false,
+            "icon": "mail",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Email Output",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "build_output",
+                "name": "email_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "ai_subject": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "AI Subject Override",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "ai_subject",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import json\r\nimport re\r\nfrom google import genai\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import (\r\n    DataInput,\r\n    MessageTextInput,\r\n    BoolInput,\r\n    Output,\r\n)\r\nfrom langflow.schema.data import Data\r\n\r\n# 🔑 Put your Gemini API key here\r\nGOOGLE_API_KEY = \"YOUR_GOOGLE_KEY\"\r\n\r\n\r\nclass AdvancedEmailGenerator(Component):\r\n    display_name = \"Advanced Email Generator (AI + Manual)\"\r\n    description = \"Generate emails using Gemini OR write manually. No inline images.\"\r\n    icon = \"mail\"\r\n    name = \"AdvancedEmailGenerator\"\r\n\r\n    inputs = [\r\n        # Recipient from RecipientIterator: {email, row}\r\n        DataInput(\r\n            name=\"input_data\",\r\n            display_name=\"Recipient Input\",\r\n            info=\"Connect from Recipient Iterator (each item: {email, row}).\",\r\n        ),\r\n\r\n        # Mode switch\r\n        BoolInput(\r\n            name=\"use_gemini\",\r\n            display_name=\"Use Gemini AI?\",\r\n            value=False,\r\n        ),\r\n\r\n        # AI mode params\r\n        MessageTextInput(\r\n            name=\"company_name\",\r\n            display_name=\"Company Name\",\r\n            value=\"\",\r\n        ),\r\n        MessageTextInput(\r\n            name=\"tone\",\r\n            display_name=\"Tone\",\r\n            value=\"friendly\",\r\n        ),\r\n        MessageTextInput(\r\n            name=\"offer\",\r\n            display_name=\"Offer\",\r\n            value=\"\",\r\n        ),\r\n        MessageTextInput(\r\n            name=\"ai_subject\",\r\n            display_name=\"AI Subject Override\",\r\n            value=\"\",\r\n        ),\r\n\r\n        # Manual mode params\r\n        MessageTextInput(\r\n            name=\"manual_subject\",\r\n            display_name=\"Manual Subject\",\r\n            value=\"\",\r\n        ),\r\n        MessageTextInput(\r\n            name=\"manual_html\",\r\n            display_name=\"Manual HTML Body\",\r\n            value=\"\",\r\n        ),\r\n        MessageTextInput(\r\n            name=\"manual_text\",\r\n            display_name=\"Manual Plain Text\",\r\n            value=\"\",\r\n        ),\r\n    ]\r\n\r\n    outputs = [\r\n        Output(\r\n            display_name=\"Email Output\",\r\n            name=\"email_output\",\r\n            method=\"build_output\",\r\n        ),\r\n    ]\r\n\r\n    def build_output(self) -> Data:\r\n        # -------- Extract recipient --------\r\n        input_val = (\r\n            self.input_data.value\r\n            if hasattr(self.input_data, \"value\")\r\n            else self.input_data\r\n        )\r\n\r\n        if not isinstance(input_val, dict) or \"email\" not in input_val:\r\n            raise ValueError(\"Invalid input format. Expected {email, row}.\")\r\n\r\n        recipient_email = input_val[\"email\"]\r\n        row_data = input_val.get(\"row\", {})\r\n\r\n        # -------- MODE 1: MANUAL EMAIL --------\r\n        if not self.use_gemini:\r\n            subject = self.manual_subject\r\n            html = self.manual_html\r\n            text = self.manual_text\r\n\r\n        # -------- MODE 2: GEMINI AI EMAIL --------\r\n        else:\r\n            client = genai.Client(api_key=GOOGLE_API_KEY)\r\n\r\n            prompt = f\"\"\"\r\nWrite a marketing email in STRICT JSON.\r\n\r\nCompany: {self.company_name}\r\nTone: {self.tone}\r\nOffer: {self.offer}\r\nRecipient Email: {recipient_email}\r\nRecipient Data: {json.dumps(row_data, ensure_ascii=False)}\r\n\r\nSubject Override (if not empty): {self.ai_subject}\r\n\r\nReturn ONLY this JSON:\r\n{{\r\n  \"subject\": \"\",\r\n  \"preheader\": \"\",\r\n  \"body_html\": \"\",\r\n  \"plain_text\": \"\"\r\n}}\r\n\"\"\"\r\n\r\n            response = client.models.generate_content(\r\n                model=\"gemini-2.0-flash\",\r\n                contents=prompt,\r\n            )\r\n\r\n            raw = response.text.strip()\r\n\r\n            # Try parsing JSON directly\r\n            try:\r\n                email_json = json.loads(raw)\r\n            except Exception:\r\n                # Fallback: extract {...}\r\n                match = re.search(r\"\\{[\\s\\S]*\\}\", raw)\r\n                if not match:\r\n                    raise ValueError(f\"Gemini returned invalid JSON:\\n\\n{raw}\")\r\n                email_json = json.loads(match.group(0))\r\n\r\n            subject = email_json.get(\"subject\", \"\")\r\n            html = email_json.get(\"body_html\", \"\")\r\n            text = email_json.get(\"plain_text\", \"\")\r\n\r\n        # -------- Final output to SMTP --------\r\n        final_out = {\r\n            \"recipient\": recipient_email,\r\n            \"row\": row_data,\r\n            \"subject\": subject,\r\n            \"preheader\": \"\",\r\n            \"html\": html,\r\n            \"text\": text,\r\n            # kept for compatibility with your SMTP (will just be None)\r\n            \"inline_image_path\": None,\r\n            \"cid_name\": None,\r\n        }\r\n\r\n        result = Data(value=final_out)\r\n        self.status = result\r\n        return result\r\n"
+              },
+              "company_name": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Company Name",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "company_name",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "input_data": {
+                "_input_type": "DataInput",
+                "advanced": false,
+                "display_name": "Recipient Input",
+                "dynamic": false,
+                "info": "Connect from Recipient Iterator (each item: {email, row}).",
+                "input_types": [
+                  "Data"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "input_data",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              },
+              "manual_html": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Manual HTML Body",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "manual_html",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "manual_subject": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Manual Subject",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "manual_subject",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "manual_text": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Manual Plain Text",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "manual_text",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "offer": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Offer",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "offer",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "tone": {
+                "_input_type": "MessageTextInput",
+                "advanced": false,
+                "display_name": "Tone",
+                "dynamic": false,
+                "info": "",
+                "input_types": [
+                  "Message"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "load_from_db": false,
+                "name": "tone",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "str",
+                "value": ""
+              },
+              "use_gemini": {
+                "_input_type": "BoolInput",
+                "advanced": false,
+                "display_name": "Use Gemini AI?",
+                "dynamic": false,
+                "info": "",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "use_gemini",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_metadata": true,
+                "type": "bool",
+                "value": false
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "AdvancedEmailGenerator"
+        },
+        "dragging": false,
+        "id": "CustomComponent-KpIGR",
+        "measured": {
+          "height": 803,
+          "width": 320
+        },
+        "position": {
+          "x": 15.297204920030708,
+          "y": -8.208766333380346
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "CustomComponent-5W81W",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Parses CSV/XLSX/TXT file and extracts all email recipients. No image input. No analysis.",
+            "display_name": "File Processor (Email List Only)",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "file_selector"
+            ],
+            "frozen": false,
+            "icon": "file",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Recipients",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "build_output",
+                "name": "output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "import os\r\nimport pandas as pd\r\nfrom langflow.custom.custom_component.component import Component\r\nfrom langflow.io import FileInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass FileProcessor(Component):\r\n    display_name = \"File Processor (Email List Only)\"\r\n    description = \"Parses CSV/XLSX/TXT file and extracts all email recipients. No image input. No analysis.\"\r\n    icon = \"file\"\r\n    name = \"FileProcessor\"\r\n\r\n    inputs = [\r\n        FileInput(\r\n            name=\"file_selector\",\r\n            display_name=\"Upload File\",\r\n            info=\"Upload CSV/XLSX/TXT containing the email list.\",\r\n            file_types=[\"csv\", \"txt\", \"xlsx\", \"xls\"],\r\n        )\r\n    ]\r\n\r\n    outputs = [\r\n        Output(display_name=\"Recipients\", name=\"output\", method=\"build_output\"),\r\n    ]\r\n\r\n    # -------------------------------\r\n    # PARSE RECIPIENT FILE\r\n    # -------------------------------\r\n    def parse_recipients(self, file_path):\r\n        ext = os.path.splitext(file_path)[1].lower()\r\n\r\n        if ext in [\".csv\", \".txt\"]:\r\n            df = pd.read_csv(file_path)\r\n        elif ext in [\".xlsx\", \".xls\"]:\r\n            df = pd.read_excel(file_path)\r\n        else:\r\n            raise ValueError(\"Unsupported file format.\")\r\n\r\n        # Automatically find email column\r\n        email_col = next(\r\n            (c for c in df.columns if \"email\" in c.lower()),\r\n            df.columns[0]\r\n        )\r\n\r\n        recipients = []\r\n        for _, row in df.iterrows():\r\n            email = str(row[email_col]).strip()\r\n            if \"@\" not in email:\r\n                continue\r\n            recipients.append({\"email\": email, \"row\": row.to_dict()})\r\n\r\n        return recipients\r\n\r\n    # -------------------------------\r\n    # MAIN EXECUTION\r\n    # -------------------------------\r\n    def build_output(self) -> Data:\r\n        if not self.file_selector:\r\n            raise ValueError(\"Upload a recipients file.\")\r\n\r\n        recipients = self.parse_recipients(self.file_selector)\r\n\r\n        output = {\r\n            \"recipients\": recipients\r\n        }\r\n\r\n        data = Data(value=output)\r\n        self.status = data\r\n        return data\r\n"
+              },
+              "file_selector": {
+                "_input_type": "FileInput",
+                "advanced": false,
+                "display_name": "Upload File",
+                "dynamic": false,
+                "fileTypes": [
+                  "csv",
+                  "txt",
+                  "xlsx",
+                  "xls"
+                ],
+                "file_path": "8cc028f3-1c24-4b03-88e4-1a530c303231/test_recipients.xlsx",
+                "info": "Upload CSV/XLSX/TXT containing the email list.",
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "file_selector",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "temp_file": false,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "file",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "FileProcessor"
+        },
+        "dragging": false,
+        "id": "CustomComponent-5W81W",
+        "measured": {
+          "height": 225,
+          "width": 320
+        },
+        "position": {
+          "x": -1145.2592189565212,
+          "y": -16.39550464973742
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "CustomComponent-enm48",
+          "node": {
+            "base_classes": [
+              "Data"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Checks SMTP result JSON and routes based on status=='sent' or 'failed'.",
+            "display_name": "Email Status Router",
+            "documentation": "",
+            "edited": true,
+            "field_order": [
+              "smtp_result"
+            ],
+            "frozen": false,
+            "icon": "toggle-right",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Sent → Continue Loop",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "sent_route",
+                "name": "sent_output",
+                "options": null,
+                "required_inputs": null,
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              },
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Failed → Stop Loop",
+                "group_outputs": false,
+                "hidden": null,
+                "method": "failed_route",
+                "name": "failed_output",
+                "options": null,
+                "required_inputs": null,
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.custom.custom_component.component import Component\r\nfrom langflow.io import DataInput, Output\r\nfrom langflow.schema.data import Data\r\n\r\n\r\nclass EmailStatusRouter(Component):\r\n    display_name = \"Email Status Router\"\r\n    description = \"Checks SMTP result JSON and routes based on status=='sent' or 'failed'.\"\r\n    icon = \"toggle-right\"\r\n    name = \"EmailStatusRouter\"\r\n\r\n    inputs = [\r\n        DataInput(\r\n            name=\"smtp_result\",\r\n            display_name=\"SMTP Result\",\r\n            info=\"Connect the output of SMTP Email Sender\"\r\n        )\r\n    ]\r\n\r\n    outputs = [\r\n        Output(display_name=\"Sent → Continue Loop\", name=\"sent_output\", method=\"sent_route\"),\r\n        Output(display_name=\"Failed → Stop Loop\", name=\"failed_output\", method=\"failed_route\"),\r\n    ]\r\n\r\n    def get_status(self):\r\n        value = (\r\n            self.smtp_result.value\r\n            if hasattr(self.smtp_result, \"value\")\r\n            else self.smtp_result\r\n        )\r\n\r\n        if not isinstance(value, dict):\r\n            raise ValueError(\"EmailStatusRouter expects a dict from SMTP node.\")\r\n\r\n        return value.get(\"status\", \"\").lower()\r\n\r\n    def sent_route(self) -> Data:\r\n        status = self.get_status()\r\n        if status == \"sent\":\r\n            return Data(value={\"continue\": True})\r\n        return Data(value={})\r\n\r\n    def failed_route(self) -> Data:\r\n        status = self.get_status()\r\n        if status != \"sent\":\r\n            return Data(value={\"continue\": False})\r\n        return Data(value={})\r\n"
+              },
+              "smtp_result": {
+                "_input_type": "DataInput",
+                "advanced": false,
+                "display_name": "SMTP Result",
+                "dynamic": false,
+                "info": "Connect the output of SMTP Email Sender",
+                "input_types": [
+                  "Data"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "smtp_result",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "sent_output",
+          "showNode": true,
+          "type": "EmailStatusRouter"
+        },
+        "dragging": false,
+        "id": "CustomComponent-enm48",
+        "measured": {
+          "height": 181,
+          "width": 320
+        },
+        "position": {
+          "x": 780.8693310246404,
+          "y": 590.851725662032
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "LoopComponent-7PRvV",
+          "node": {
+            "base_classes": [
+              "Data",
+              "DataFrame"
+            ],
+            "beta": false,
+            "category": "logic",
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Iterates over a list of Data objects, outputting one item at a time and aggregating results from loop inputs.",
+            "display_name": "Loop",
+            "documentation": "https://docs.langflow.org/components-logic#loop",
+            "edited": false,
+            "field_order": [
+              "data"
+            ],
+            "frozen": false,
+            "icon": "infinity",
+            "key": "LoopComponent",
+            "legacy": false,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": true,
+                "cache": true,
+                "display_name": "Item",
+                "group_outputs": true,
+                "method": "item_output",
+                "name": "item",
+                "selected": "Data",
+                "tool_mode": true,
+                "types": [
+                  "Data"
+                ],
+                "value": "__UNDEFINED__"
+              },
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "Done",
+                "group_outputs": true,
+                "method": "done_output",
+                "name": "done",
+                "selected": "DataFrame",
+                "tool_mode": true,
+                "types": [
+                  "DataFrame"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "score": 2.220446049250313e-16,
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.custom.custom_component.component import Component\nfrom langflow.inputs.inputs import HandleInput\nfrom langflow.schema.data import Data\nfrom langflow.schema.dataframe import DataFrame\nfrom langflow.template.field.base import Output\n\n\nclass LoopComponent(Component):\n    display_name = \"Loop\"\n    description = (\n        \"Iterates over a list of Data objects, outputting one item at a time and aggregating results from loop inputs.\"\n    )\n    documentation: str = \"https://docs.langflow.org/components-logic#loop\"\n    icon = \"infinity\"\n\n    inputs = [\n        HandleInput(\n            name=\"data\",\n            display_name=\"Inputs\",\n            info=\"The initial list of Data objects or DataFrame to iterate over.\",\n            input_types=[\"DataFrame\"],\n        ),\n    ]\n\n    outputs = [\n        Output(display_name=\"Item\", name=\"item\", method=\"item_output\", allows_loop=True, group_outputs=True),\n        Output(display_name=\"Done\", name=\"done\", method=\"done_output\", group_outputs=True),\n    ]\n\n    def initialize_data(self) -> None:\n        \"\"\"Initialize the data list, context index, and aggregated list.\"\"\"\n        if self.ctx.get(f\"{self._id}_initialized\", False):\n            return\n\n        # Ensure data is a list of Data objects\n        data_list = self._validate_data(self.data)\n\n        # Store the initial data and context variables\n        self.update_ctx(\n            {\n                f\"{self._id}_data\": data_list,\n                f\"{self._id}_index\": 0,\n                f\"{self._id}_aggregated\": [],\n                f\"{self._id}_initialized\": True,\n            }\n        )\n\n    def _validate_data(self, data):\n        \"\"\"Validate and return a list of Data objects.\"\"\"\n        if isinstance(data, DataFrame):\n            return data.to_data_list()\n        if isinstance(data, Data):\n            return [data]\n        if isinstance(data, list) and all(isinstance(item, Data) for item in data):\n            return data\n        msg = \"The 'data' input must be a DataFrame, a list of Data objects, or a single Data object.\"\n        raise TypeError(msg)\n\n    def evaluate_stop_loop(self) -> bool:\n        \"\"\"Evaluate whether to stop item or done output.\"\"\"\n        current_index = self.ctx.get(f\"{self._id}_index\", 0)\n        data_length = len(self.ctx.get(f\"{self._id}_data\", []))\n        return current_index > data_length\n\n    def item_output(self) -> Data:\n        \"\"\"Output the next item in the list or stop if done.\"\"\"\n        self.initialize_data()\n        current_item = Data(text=\"\")\n\n        if self.evaluate_stop_loop():\n            self.stop(\"item\")\n        else:\n            # Get data list and current index\n            data_list, current_index = self.loop_variables()\n            if current_index < len(data_list):\n                # Output current item and increment index\n                try:\n                    current_item = data_list[current_index]\n                except IndexError:\n                    current_item = Data(text=\"\")\n            self.aggregated_output()\n            self.update_ctx({f\"{self._id}_index\": current_index + 1})\n\n        # Now we need to update the dependencies for the next run\n        self.update_dependency()\n        return current_item\n\n    def update_dependency(self):\n        item_dependency_id = self.get_incoming_edge_by_target_param(\"item\")\n        if item_dependency_id not in self.graph.run_manager.run_predecessors[self._id]:\n            self.graph.run_manager.run_predecessors[self._id].append(item_dependency_id)\n\n    def done_output(self) -> DataFrame:\n        \"\"\"Trigger the done output when iteration is complete.\"\"\"\n        self.initialize_data()\n\n        if self.evaluate_stop_loop():\n            self.stop(\"item\")\n            self.start(\"done\")\n\n            aggregated = self.ctx.get(f\"{self._id}_aggregated\", [])\n\n            return DataFrame(aggregated)\n        self.stop(\"done\")\n        return DataFrame([])\n\n    def loop_variables(self):\n        \"\"\"Retrieve loop variables from context.\"\"\"\n        return (\n            self.ctx.get(f\"{self._id}_data\", []),\n            self.ctx.get(f\"{self._id}_index\", 0),\n        )\n\n    def aggregated_output(self) -> list[Data]:\n        \"\"\"Return the aggregated list once all items are processed.\"\"\"\n        self.initialize_data()\n\n        # Get data list and aggregated list\n        data_list = self.ctx.get(f\"{self._id}_data\", [])\n        aggregated = self.ctx.get(f\"{self._id}_aggregated\", [])\n        loop_input = self.item\n        if loop_input is not None and not isinstance(loop_input, str) and len(aggregated) <= len(data_list):\n            aggregated.append(loop_input)\n            self.update_ctx({f\"{self._id}_aggregated\": aggregated})\n        return aggregated\n"
+              },
+              "data": {
+                "_input_type": "HandleInput",
+                "advanced": false,
+                "display_name": "Inputs",
+                "dynamic": false,
+                "info": "The initial list of Data objects or DataFrame to iterate over.",
+                "input_types": [
+                  "DataFrame"
+                ],
+                "list": false,
+                "list_add_label": "Add More",
+                "name": "data",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "showNode": true,
+          "type": "LoopComponent"
+        },
+        "dragging": false,
+        "id": "LoopComponent-7PRvV",
+        "measured": {
+          "height": 241,
+          "width": 320
+        },
+        "position": {
+          "x": -398.39163066833135,
+          "y": 117.24969301857394
+        },
+        "selected": false,
+        "type": "genericNode"
+      },
+      {
+        "data": {
+          "id": "DataToDataFrame-K7r2B",
+          "node": {
+            "base_classes": [
+              "DataFrame"
+            ],
+            "beta": false,
+            "conditional_paths": [],
+            "custom_fields": {},
+            "description": "Converts one or multiple Data objects into a DataFrame. Each Data object corresponds to one row. Fields from `.data` become columns, and the `.text` (if present) is placed in a 'text' column.",
+            "display_name": "Data → DataFrame",
+            "documentation": "",
+            "edited": false,
+            "field_order": [
+              "data_list"
+            ],
+            "frozen": false,
+            "icon": "table",
+            "legacy": true,
+            "lf_version": "1.6.7",
+            "metadata": {},
+            "minimized": false,
+            "output_types": [],
+            "outputs": [
+              {
+                "allows_loop": false,
+                "cache": true,
+                "display_name": "DataFrame",
+                "group_outputs": false,
+                "method": "build_dataframe",
+                "name": "dataframe",
+                "selected": "DataFrame",
+                "tool_mode": true,
+                "types": [
+                  "DataFrame"
+                ],
+                "value": "__UNDEFINED__"
+              }
+            ],
+            "pinned": false,
+            "replacement": [
+              "processing.DataOperations",
+              "processing.TypeConverterComponent"
+            ],
+            "template": {
+              "_type": "Component",
+              "code": {
+                "advanced": true,
+                "dynamic": true,
+                "fileTypes": [],
+                "file_path": "",
+                "info": "",
+                "list": false,
+                "load_from_db": false,
+                "multiline": true,
+                "name": "code",
+                "password": false,
+                "placeholder": "",
+                "required": true,
+                "show": true,
+                "title_case": false,
+                "type": "code",
+                "value": "from langflow.custom.custom_component.component import Component\nfrom langflow.io import DataInput, Output\nfrom langflow.schema.data import Data\nfrom langflow.schema.dataframe import DataFrame\n\n\nclass DataToDataFrameComponent(Component):\n    display_name = \"Data → DataFrame\"\n    description = (\n        \"Converts one or multiple Data objects into a DataFrame. \"\n        \"Each Data object corresponds to one row. Fields from `.data` become columns, \"\n        \"and the `.text` (if present) is placed in a 'text' column.\"\n    )\n    icon = \"table\"\n    name = \"DataToDataFrame\"\n    legacy = True\n    replacement = [\"processing.DataOperations\", \"processing.TypeConverterComponent\"]\n\n    inputs = [\n        DataInput(\n            name=\"data_list\",\n            display_name=\"Data or Data List\",\n            info=\"One or multiple Data objects to transform into a DataFrame.\",\n            is_list=True,\n        ),\n    ]\n\n    outputs = [\n        Output(\n            display_name=\"DataFrame\",\n            name=\"dataframe\",\n            method=\"build_dataframe\",\n            info=\"A DataFrame built from each Data object's fields plus a 'text' column.\",\n        ),\n    ]\n\n    def build_dataframe(self) -> DataFrame:\n        \"\"\"Builds a DataFrame from Data objects by combining their fields.\n\n        For each Data object:\n          - Merge item.data (dictionary) as columns\n          - If item.text is present, add 'text' column\n\n        Returns a DataFrame with one row per Data object.\n        \"\"\"\n        data_input = self.data_list\n\n        # If user passed a single Data, it might come in as a single object rather than a list\n        if not isinstance(data_input, list):\n            data_input = [data_input]\n\n        rows = []\n        for item in data_input:\n            if not isinstance(item, Data):\n                msg = f\"Expected Data objects, got {type(item)} instead.\"\n                raise TypeError(msg)\n\n            # Start with a copy of item.data or an empty dict\n            row_dict = dict(item.data) if item.data else {}\n\n            # If the Data object has text, store it under 'text' col\n            text_val = item.get_text()\n            if text_val:\n                row_dict[\"text\"] = text_val\n\n            rows.append(row_dict)\n\n        # Build a DataFrame from these row dictionaries\n        df_result = DataFrame(rows)\n        self.status = df_result  # store in self.status for logs\n        return df_result\n"
+              },
+              "data_list": {
+                "_input_type": "DataInput",
+                "advanced": false,
+                "display_name": "Data or Data List",
+                "dynamic": false,
+                "info": "One or multiple Data objects to transform into a DataFrame.",
+                "input_types": [
+                  "Data"
+                ],
+                "list": true,
+                "list_add_label": "Add More",
+                "name": "data_list",
+                "placeholder": "",
+                "required": false,
+                "show": true,
+                "title_case": false,
+                "tool_mode": false,
+                "trace_as_input": true,
+                "trace_as_metadata": true,
+                "type": "other",
+                "value": ""
+              }
+            },
+            "tool_mode": false
+          },
+          "selected_output": "dataframe",
+          "showNode": true,
+          "type": "DataToDataFrame"
+        },
+        "dragging": false,
+        "id": "DataToDataFrame-K7r2B",
+        "measured": {
+          "height": 292,
+          "width": 320
+        },
+        "position": {
+          "x": -775.549534316267,
+          "y": -79.51086284424201
+        },
+        "selected": false,
+        "type": "genericNode"
+      }
+    ],
+    "viewport": {
+      "x": 618.3502849997217,
+      "y": 184.27897707860953,
+      "zoom": 0.4617380482757189
+    }
+  },
+  "description": "The Power of Language at Your Fingertips.",
+  "endpoint_name": null,
+  "id": "ea26f2f3-8d17-43c6-8cc7-0cf02ce71e44",
+  "is_component": false,
+  "last_tested_version": "1.6.7",
+  "name": "Email sender agent",
+  "tags": []
+}
